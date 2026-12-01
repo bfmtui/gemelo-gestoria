@@ -1,0 +1,182 @@
+{
+ "actualizado": "2026-11-30",
+ "periodo_revisado": "2026-10-29 a 2026-11-28",
+ "fuentes_vigiladas": [
+  "BOE (Sección I, Disposiciones generales)",
+  "DOG (Diario Oficial de Galicia)",
+  "Novedades de la Agencia Tributaria"
+ ],
+ "nota_general": "Los reales decretos-leyes ya están en vigor, pero como las Cortes están disueltas la Diputación Permanente tiene que convalidarlos en 30 días. Si no los convalida, dejan de aplicarse. Esta lista resume la norma; confirma con la gestoría antes de decidir.",
+ "normas": [
+  {
+   "id": "rdl43-iva-anual",
+   "titulo": "IVA anual voluntario para autónomos que facturan menos de 85.000 €",
+   "norma": "Real Decreto-ley 43/2026, de 24 de noviembre (arts. 163 tricies y siguientes de la Ley del IVA)",
+   "boletin": "BOE núm. 293 · BOE-A-2026-24701",
+   "ambito": "IVA",
+   "publicado": "2026-11-25",
+   "vigor": "2026-11-26",
+   "efectos": "2027-01-01",
+   "estado": "En vigor, pendiente de convalidación",
+   "resumen": "Nuevo régimen opcional: una sola declaración de IVA al año (en enero) en lugar de las trimestrales, con tres pagos a cuenta domiciliados el 20 de abril, julio y octubre (cada uno, una cuarta parte de lo ingresado el año anterior). Hay que quedarse al menos tres años. No es una exención: el IVA se sigue cobrando y pagando. No se puede usar con el régimen simplificado ni con el criterio de caja, y las ventas en recargo de equivalencia quedan fuera.",
+   "aplica": {
+    "iva": "general"
+   },
+   "si_aplica": "Si pasáis al régimen general de IVA y facturáis menos de 85.000 €, podéis optar en marzo de 2027 para ese mismo año.",
+   "si_no_aplica": "Con recargo de equivalencia no presentáis 303, así que este régimen no os cambia nada.",
+   "plazo": "2027-03-31",
+   "plazo_txt": "Opción para 2027: durante marzo de 2027",
+   "enlace": "https://www.boe.es/boe/dias/2026/11/25/pdfs/BOE-A-2026-24701.pdf"
+  },
+  {
+   "id": "rdl43-pagos-130",
+   "titulo": "Pagos fraccionados del IRPF (modelo 130): baja al 19 % y exención por debajo de 85.000 €",
+   "norma": "Real Decreto-ley 43/2026, de 24 de noviembre",
+   "boletin": "BOE núm. 293 · BOE-A-2026-24701",
+   "ambito": "IRPF",
+   "publicado": "2026-11-25",
+   "vigor": "2026-11-26",
+   "efectos": "2027-01-01",
+   "estado": "En vigor, pendiente de convalidación",
+   "resumen": "El modelo 130 pasa del 20 % al 19 % si la cifra de negocios es inferior a 250.000 €. Quien facture menos de 85.000 € y en su última renta le devolvieron todos los pagos fraccionados, deja de estar obligado a hacerlos. Nueva opción de pagar cuartas partes de la cuota del año anterior, domiciliadas, eligiéndola en el censo (para 2027, en marzo de 2027).",
+   "aplica": {
+    "irpf": "directa"
+   },
+   "si_aplica": "En estimación directa os afecta desde el primer 130 de 2027 (abril). Pregunta a la gestoría si os conviene la opción de cuartas partes.",
+   "si_no_aplica": "En módulos presentáis el 131, no el 130.",
+   "plazo": "2027-03-31",
+   "plazo_txt": "Opción de cuartas partes para 2027: marzo de 2027",
+   "enlace": "https://www.boe.es/boe/dias/2026/11/25/pdfs/BOE-A-2026-24701.pdf"
+  },
+  {
+   "id": "rdl43-dificil-justificacion",
+   "titulo": "Gastos de difícil justificación: del 5 % al 10 %, con tope de 3.000 €",
+   "norma": "Real Decreto-ley 43/2026, de 24 de noviembre",
+   "boletin": "BOE núm. 293 · BOE-A-2026-24701",
+   "ambito": "IRPF",
+   "publicado": "2026-11-25",
+   "vigor": "2026-11-26",
+   "efectos": "2026-01-01",
+   "estado": "En vigor, pendiente de convalidación",
+   "resumen": "En estimación directa simplificada, la deducción por provisiones y gastos de difícil justificación sube del 5 % al 10 % del rendimiento neto, y el máximo anual de 2.000 € a 3.000 €. Se aplica ya al ejercicio 2026.",
+   "aplica": {
+    "irpf": "directa"
+   },
+   "si_aplica": "Baja el IRPF de 2026: se nota en el 130 del cuarto trimestre (enero de 2027) y en la renta de 2026. Comprueba que la gestoría lo aplica.",
+   "si_no_aplica": "Solo para estimación directa simplificada.",
+   "enlace": "https://www.boe.es/boe/dias/2026/11/25/pdfs/BOE-A-2026-24701.pdf"
+  },
+  {
+   "id": "rdl43-modulos",
+   "titulo": "Módulos: reducción del 10 % en 2026 y límites de 250.000 € en 2026 y 2027",
+   "norma": "Real Decreto-ley 43/2026, de 24 de noviembre",
+   "boletin": "BOE núm. 293 · BOE-A-2026-24701",
+   "ambito": "IRPF e IVA",
+   "publicado": "2026-11-25",
+   "vigor": "2026-11-26",
+   "efectos": "2026-01-01",
+   "estado": "En vigor, pendiente de convalidación",
+   "resumen": "La reducción general del rendimiento neto en módulos sube del 5 % al 10 % para 2026. Se mantienen en 2026 y 2027 los límites para seguir en módulos (250.000 € de ingresos, 125.000 € facturados a empresas, 250.000 € de compras) y en el régimen simplificado de IVA (250.000 €), en vez de bajar a 150.000 €.",
+   "aplica": {
+    "irpf": "modulos"
+   },
+   "si_aplica": "Baja el IRPF de 2026 (131 del cuarto trimestre) y podéis seguir en módulos en 2027.",
+   "si_no_aplica": "Solo para quien tributa por módulos.",
+   "enlace": "https://www.boe.es/boe/dias/2026/11/25/pdfs/BOE-A-2026-24701.pdf"
+  },
+  {
+   "id": "rdl43-renuncia-modulos",
+   "titulo": "Plazo para renunciar o volver a módulos para 2027: hasta el 31 de diciembre",
+   "norma": "Real Decreto-ley 43/2026 y Orden HAC/1161/2026",
+   "boletin": "BOE núm. 293 · BOE-A-2026-24701",
+   "ambito": "IRPF e IVA",
+   "publicado": "2026-11-25",
+   "vigor": "2026-11-26",
+   "efectos": "2027-01-01",
+   "estado": "En vigor, pendiente de convalidación",
+   "resumen": "Del 26 de noviembre al 31 de diciembre de 2026 se puede renunciar a módulos o al régimen simplificado de IVA para 2027, o revocar una renuncia anterior, con el modelo 036/037. Las renuncias presentadas desde el 6 de noviembre valen y se pueden cambiar en este plazo.",
+   "aplica": {},
+   "si_aplica": "Es el momento de decidir con la gestoría si en 2027 seguís como estáis (decisión del relevo: módulos o estimación directa).",
+   "plazo": "2026-12-31",
+   "plazo_txt": "Hasta el 31/12/2026",
+   "enlace": "https://www.boe.es/boe/dias/2026/11/25/pdfs/BOE-A-2026-24701.pdf"
+  },
+  {
+   "id": "rdl43-verifactu",
+   "titulo": "Verifactu se aplaza al 6 de octubre de 2028",
+   "norma": "Real Decreto-ley 43/2026, de 24 de noviembre (modifica el RD 1007/2023)",
+   "boletin": "BOE núm. 293 · BOE-A-2026-24701",
+   "ambito": "Facturación",
+   "publicado": "2026-11-25",
+   "vigor": "2026-11-26",
+   "efectos": "2028-10-06",
+   "estado": "En vigor, pendiente de convalidación",
+   "resumen": "La obligación de usar programas de facturación adaptados (Verifactu) para autónomos pasa del 1 de julio de 2027 al 6 de octubre de 2028, la misma fecha que la factura electrónica entre empresas. Para sociedades pasa del 1 de enero de 2027 a la misma fecha.",
+   "aplica": {},
+   "si_aplica": "Si facturáis o dais tickets con programa o caja registradora, no hace falta cambiarlo antes de octubre de 2028. Con talonario en papel no os obliga.",
+   "enlace": "https://www.boe.es/boe/dias/2026/11/25/pdfs/BOE-A-2026-24701.pdf"
+  },
+  {
+   "id": "orden-hac-1161-2026",
+   "titulo": "Orden de módulos para 2027: reducción general del 5 %",
+   "norma": "Orden HAC/1161/2026, de 4 de noviembre",
+   "boletin": "BOE · BOE-A-2026-23174",
+   "ambito": "IRPF e IVA",
+   "publicado": "2026-11-05",
+   "vigor": "2026-11-06",
+   "efectos": "2027-01-01",
+   "estado": "En vigor",
+   "resumen": "Fija los módulos de IRPF y del régimen simplificado de IVA para 2027. El rendimiento neto de módulos de 2027 se puede reducir un 5 %. Abre el plazo de renuncia o revocación para 2027 hasta el 31 de diciembre de 2026.",
+   "aplica": {
+    "irpf": "modulos"
+   },
+   "si_aplica": "Son los módulos con los que calcularéis el 131 de 2027.",
+   "si_no_aplica": "Solo para quien tributa por módulos.",
+   "plazo": "2026-12-31",
+   "plazo_txt": "Renuncia o revocación hasta el 31/12/2026",
+   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23174"
+  },
+  {
+   "id": "rdl42-permisos",
+   "titulo": "Más permisos para empleados: duelo de 10 días y 20 semanas por nacimiento",
+   "norma": "Real Decreto-ley 42/2026, de 24 de noviembre",
+   "boletin": "BOE núm. 293 · BOE-A-2026-24700",
+   "ambito": "Laboral",
+   "publicado": "2026-11-25",
+   "vigor": "2026-11-26",
+   "efectos": "2026-11-26",
+   "estado": "En vigor, pendiente de convalidación",
+   "resumen": "Permiso por fallecimiento de cónyuge, pareja o familiar de primer grado: 10 días laborables (3 días, o 5 con desplazamiento, para el resto hasta segundo grado). Un día para acompañar en la ayuda para morir. Adaptación de jornada por cuidados paliativos. Nacimiento y cuidado del menor: 20 semanas (34 en familias monoparentales); el disfrute de la ampliación se puede pedir desde el 1 de marzo de 2027.",
+   "aplica": {
+    "trab": true
+   },
+   "si_aplica": "Os afecta como empleadores: actualizad los permisos de vuestros trabajadores.",
+   "si_no_aplica": "Solo afecta si tenéis personas contratadas (actívalo en Ajustes si las tenéis).",
+   "enlace": "https://www.boe.es/boe/dias/2026/11/25/pdfs/BOE-A-2026-24700.pdf"
+  },
+  {
+   "id": "rdl38-smi-irpf",
+   "titulo": "Quien cobre el salario mínimo de 2027 no tendrá retención de IRPF",
+   "norma": "Real Decreto-ley 38/2026, de 17 de noviembre",
+   "boletin": "BOE núm. 287 · BOE-A-2026-24120",
+   "ambito": "Laboral e IRPF",
+   "publicado": "2026-11-18",
+   "vigor": "2026-11-19",
+   "efectos": "2027-01-01",
+   "estado": "En vigor y convalidado (BOE 28/11/2026, BOE-A-2026-25021)",
+   "resumen": "Sube la deducción por rendimientos del trabajo y ajusta las retenciones para que quien cobre el salario mínimo de 2027 (18.004 € al año) no pague IRPF ni tenga retención. No cambia el IVA ni la tributación de los autónomos.",
+   "aplica": {
+    "trab": true
+   },
+   "si_aplica": "Si tenéis empleados con sueldos cercanos al mínimo, sus nóminas de 2027 llevarán menos o ninguna retención.",
+   "si_no_aplica": "Solo afecta a las nóminas de empleados.",
+   "enlace": "https://www.boe.es/boe/dias/2026/11/18/pdfs/BOE-A-2026-24120.pdf"
+  }
+ ],
+ "pendientes": [
+  "Cuotas de autónomos de 2027: todavía no se han publicado; la reforma del sistema de cotización está bloqueada. Se vigila cada semana.",
+  "Convalidación de los reales decretos-leyes 42/2026 y 43/2026 por la Diputación Permanente (como tarde, hacia el 25 de diciembre de 2026). A 28/11 aún no se ha publicado.",
+  "DOG: en el último mes no se ha publicado ninguna norma de Galicia sobre IVA, impuestos o autónomos que cambie vuestra actividad (las ayudas están en su pestaña).",
+  "El BOE del 30/11/2026 no se pudo leer en esta revisión; se revisará en la próxima."
+ ]
+}
