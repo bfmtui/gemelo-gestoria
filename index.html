@@ -122,9 +122,13 @@ body[data-rol=movil] .hero,body[data-rol=movil] #syncBtn,body[data-rol=movil] #h
 .mchip[data-modo=real]{color:var(--ok)}.mchip[data-modo=prueba]{color:var(--dice)}
 .mchip[aria-pressed=true]{color:#fff}.mchip[data-modo=real][aria-pressed=true]{background:var(--ok);border-color:var(--ok)}.mchip[data-modo=prueba][aria-pressed=true]{background:var(--dice);border-color:var(--dice)}
 #updBar{position:fixed;left:50%;transform:translateX(-50%);top:10px;z-index:60;max-width:calc(100% - 20px);display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:var(--ink);color:var(--bg);padding:10px 14px;border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.25);font-size:15px}#updBar[hidden]{display:none}#updBar #updNo{background:transparent;color:inherit;border-color:currentColor}
+body[data-rol=movil] #instBtn{display:none!important}body[data-rol=movil] header.top.band{padding-top:8px!important;padding-bottom:8px!important}
+body[data-rol=movil] header.top .wrap{padding-top:8px;padding-bottom:8px}body[data-rol=movil] header.top h1{font-size:17px;margin:0;line-height:1.2}body[data-rol=movil] header.top .hdr{gap:6px;align-items:center}body[data-rol=movil] header.top .hdr .mut{display:none}body[data-rol=movil] header.top .pill{min-height:26px!important;font-size:12px;padding:2px 9px}
+body[data-rol=movil] main .wrap{padding-top:6px}body[data-rol=movil] #v-movil-dia h2,body[data-rol=movil] #v-movil-hist h2{font-size:18px;margin:6px 0 0}body[data-rol=movil] #v-movil-dia>p,body[data-rol=movil] #v-movil-hist>p{font-size:13px;margin:0 0 6px}
+body[data-rol=movil] .mdBox{padding:8px 10px;gap:6px}body[data-rol=movil] .sdL input{font-size:16px;min-height:38px;padding:4px 8px}body[data-rol=movil] .sdX{min-height:36px;min-width:36px}body[data-rol=movil] .mdBox>button{min-height:36px;padding:4px}body[data-rol=movil] #tabs a{padding:6px 12px}body[data-rol=movil] main.band,body[data-rol=movil] main .wrap{padding-top:2px!important;margin-top:0!important}body[data-rol=movil] section{margin-top:0!important;padding-top:0!important}body[data-rol=movil] [data-cruce] table{font-size:12px}body[data-rol=movil] [data-cruce] td{padding:3px 4px}body[data-rol=movil] #mdF.col,body[data-rol=movil] #mhF.col{padding:8px;gap:8px}
 .cModoE{outline:2px solid var(--bad);outline-offset:4px;border-radius:8px}
 .mdBox{border:1px solid var(--line,#ccc);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:8px}.sdH{display:flex;justify-content:space-between;gap:8px}
-.sdL{display:grid;grid-template-columns:1fr 1fr auto;gap:6px;align-items:center}.sdL[data-t=c]{grid-template-columns:1.3fr 1fr auto auto}.sdL input{min-width:0;font-size:17px}.sdL .chk{margin:0;white-space:nowrap;font-size:14px}.sdX{min-height:40px;min-width:40px;padding:0;font-size:20px;line-height:1}
+.sdL{display:grid;grid-template-columns:1fr 1fr auto;gap:6px;align-items:center}.sdL[data-t=c]{grid-template-columns:1.3fr 1fr auto auto}.sdL[data-t=g]{grid-template-columns:1.4fr 1fr auto}.sdL input{min-width:0;font-size:17px}.sdL .chk{margin:0;white-space:nowrap;font-size:14px}.sdX{min-height:40px;min-width:40px;padding:0;font-size:20px;line-height:1}
 @media (max-width:480px){.sdL[data-t=c]{grid-template-columns:1fr 1fr auto}.sdL[data-t=c] [data-k=p]{grid-column:1/-1}.sdL[data-t=c]+.sdL[data-t=c]{border-top:1px dashed var(--line);padding-top:8px}}
 .thsort{background:none;border:0;padding:0;min-height:0;font:inherit;font-weight:700;color:inherit;cursor:pointer;text-align:left}.gfmv{min-height:36px;padding:0 12px}
 .des{width:100%}.des td,.des th{padding:4px}.des input{width:100%;min-width:64px}
@@ -137,7 +141,7 @@ nav.tabs .grupos{border-bottom:1px solid var(--line)}nav.tabs .grupos a{font-siz
 @media(max-width:1100px){.smCols3{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.smCols3>.smR{grid-column:1/-1}}@media(max-width:820px){.smCols3{grid-template-columns:minmax(0,1fr)}}
 .smRef{margin-top:6px;padding-top:6px;border-top:1px dashed var(--line);display:grid;gap:2px}
 </style>
-<script>window.GEMELO_BUILD={"gemelo": "2.21", "firebase": "1.1", "apk": "2.0", "apk_url": "GemeloGestoria-v2.0.apk"};</script><script src="firebase-config.js"></script><script src="firebase-shim.js"></script>
+<script>window.GEMELO_BUILD={"gemelo": "2.25", "firebase": "1.2", "apk": "2.0", "apk_url": "GemeloGestoria-v2.0.apk"};</script><script src="firebase-config.js"></script><script src="firebase-shim.js"></script>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
@@ -287,6 +291,9 @@ nav.tabs .grupos{border-bottom:1px solid var(--line)}nav.tabs .grupos a{font-siz
   <h3>Mes a mes</h3>
   <p class="mut small" style="margin-top:0">El prorrateo es lo que cuenta para el beneficio. La última columna es el dinero que sale ese mes, para que no te pillen los pagos anuales.</p>
   <div id="gfM"></div>
+  <h3>Pagado frente a previsto</h3>
+  <p class="mut small" style="margin-top:0">Los pagos de gastos fijos que se apuntan en «Día anterior» e «Historial», cruzados con lo que toca pagar cada mes según esta lista. Se cruzan por el nombre de la partida.</p>
+  <div id="gfX"></div>
  </section>
  <section id="v-cotejo" hidden>
   <h2>Lo que debía hacer frente a lo que hizo</h2>
@@ -571,7 +578,7 @@ const TAB_KEYS={'movil-dia':['sd'],'movil-hist':['sd'],semana:['caja','fac','int
 const TABS_USUARIO=VIEWS.filter(([v])=>v!=='ajustes');
 function vistasPermitidas(){if(!yo())return[];if(esAdmin())return VIEWS.map(v=>v[0]);if(esMovil())return['movil-dia','movil-hist'];const t=(yo().tabs||['hoy','agenda']).filter(v=>v!=='ajustes'&&VIEWS.some(x=>x[0]===v));return t.length?t:['hoy']}
 function puede(key,val){
- if(key==='usuarios')return esAdmin()||!Object.keys(usuarios()).length;
+ if(key==='usuarios')return esAdmin()||!Object.keys(usuarios()).length||extVinculando;
  if(!yo())return false;if(esAdmin())return true;
  if(key==='ajustes')return false;
  const k=key==='plan'?'plan':key.split(':')[0];
@@ -584,13 +591,38 @@ async function hashPw(pw,salt){const k=await crypto.subtle.importKey('raw',new T
 async function nuevoUsuario(nombre,pw,rol,tabs){const salt=hex(crypto.getRandomValues(new Uint8Array(16)));return{rol,salt,hash:await hashPw(pw,salt),tabs:rol==='admin'?[]:tabs,creado:new Date().toISOString(),por:SES?SES.u:nombre}}
 const NOMOK=/^[\p{L}\p{N} ._-]{2,30}$/u;
 function guardaSes(u,recordar){SES={u,exp:recordar?Date.now()+30*864e5:0};try{localStorage.removeItem('gemeloSes');sessionStorage.removeItem('gemeloSes');(recordar?localStorage:sessionStorage).setItem('gemeloSes',JSON.stringify(SES))}catch(e){}}
-function salir(){borrGuarda();borrHecho=false;SES=null;try{localStorage.removeItem('gemeloSes');sessionStorage.removeItem('gemeloSes')}catch(e){}if(dlg.open)dlg.close();puerta()}
+function salir(){borrGuarda();borrHecho=false;SES=null;try{localStorage.removeItem('gemeloSes');sessionStorage.removeItem('gemeloSes')}catch(e){}if(dlg.open)dlg.close();
+ if(window.GEMELO_ACCESO_EXTERNO&&typeof window.gemeloSalirExterno==='function'){try{window.gemeloSalirExterno()}catch(e){}return}puerta()}
+// Acceso externo (edición Firebase): el adaptador pone window.GEMELO_ACCESO_EXTERNO={email,semilla?:[{email,rol,nombre?}]} y el Gemelo entra con ese correo, sin su propio login.
+const extPw=()=>hex(crypto.getRandomValues(new Uint8Array(18)));
+const extNom=(em,L)=>{let n=String(em).split('@')[0].replace(/[^\p{L}\p{N}._-]/gu,'').slice(0,30);if(n.length<2)n='usuario';let m=n,i=2;while(L[m])m=n.slice(0,27)+i++;return m};
+let extCreando=false,extSem=false,extVinculando=false;
+async function extSemilla(){const E=window.GEMELO_ACCESO_EXTERNO;if(extSem||!E||!Array.isArray(E.semilla)||!esAdmin()||(mode==='db'&&!servidorOk))return;extSem=true;
+ const L={...usuarios()},tiene=em=>Object.values(L).some(x=>String(x.email||'').toLowerCase()===em);let n=0;
+ for(const it of E.semilla){const em=String(it&&it.email||'').trim().toLowerCase();if(!em||tiene(em))continue;const rol=['admin','usuario','movil'].includes(it.rol)?it.rol:'usuario';const nom=it.nombre&&NOMOK.test(it.nombre)&&!L[it.nombre]?it.nombre:extNom(em,L);
+  const u=await nuevoUsuario(nom,extPw(),rol,rol==='movil'?['movil-dia','movil-hist']:['hoy','agenda']);u.email=em;L[nom]=u;n++}
+ if(n){put('usuarios',{list:L});toast(n+(n===1?' usuario dado de alta':' usuarios dados de alta')+' con su correo')}}
 let listo=false,servidorOk=false;
 function puerta(){
  const L=$('#login');document.body.dataset.rol=yo()?(esAdmin()?'admin':esMovil()?'movil':'usuario'):'';
  if(!listo){L.hidden=false;L.dataset.st='';$('#lgBox').innerHTML='<p class="mut">Abriendo tus datos…</p>';return}
  if(SES&&!yo())SES=null;
- if(yo()){const era=L.hidden;L.hidden=true;L.dataset.st='';pintaSes();if(!era)route();setTimeout(borrRecupera,400);gfAutoCopia();if(dispNuevo&&!DISP.puesto){DISP.puesto=1;setDisp(DISP.nombre);nombrarAparato(true)}return}
+ const EXT=window.GEMELO_ACCESO_EXTERNO;
+ if(EXT&&EXT.email){const em=String(EXT.email).trim().toLowerCase(),L0=usuarios(),byE=Object.entries(L0).find(([,x])=>String(x.email||'').toLowerCase()===em);
+  if(yo()&&String(yo().email||'').toLowerCase()!==em)SES=null;
+  if(!yo()){
+   if(byE){SES={u:byE[0],exp:0};try{localStorage.removeItem('gemeloSes');sessionStorage.setItem('gemeloSes',JSON.stringify(SES))}catch(e){}}
+   else if(!Object.keys(L0).length){L.hidden=false;L.dataset.st='x';$('#lgBox').innerHTML='<p class="mut">Preparando tu usuario…</p>';
+    if((mode!=='db'||servidorOk)&&!extCreando){extCreando=true;(async()=>{const n=extNom(em,{}),us=await nuevoUsuario(n,extPw(),'admin');us.email=em;SES={u:n,exp:0};try{sessionStorage.setItem('gemeloSes',JSON.stringify(SES))}catch(e){}put('usuarios',{list:{[n]:us}});puerta();toast('Administrador creado: '+n+' ('+em+')')})()}return}
+   else{if(L.dataset.st==='xv'&&$('#lgV'))return;L.hidden=false;L.dataset.st='xv';$('#lgBox').innerHTML='<h2>Vincular tu correo</h2><p class="small">Tu correo <b>'+esc(em)+'</b> todavía no tiene usuario en el Gemelo. Si ya tenías usuario y contraseña del Gemelo, escríbelos una vez y quedará vinculado a este correo: a partir de ahí entrarás solo con el correo.</p><form id="lgV"><label>Usuario del Gemelo<input id="lvU" autocomplete="username" autocapitalize="none" required></label><label>Contraseña del Gemelo<input id="lvP" type="password" autocomplete="current-password" required></label><button class="pri" style="width:100%">Vincular con mi usuario del Gemelo</button><p class="small c-bad" id="lvE" role="alert"></p></form><p class="small mut">Si no tenías usuario, pide al administrador que te dé de alta con este correo.</p><button type="button" id="lgExtOut" style="width:100%">Salir</button>';$('#lgExtOut').onclick=salir;
+    $('#lgV').onsubmit=async e=>{e.preventDefault();const u=$('#lvU').value.trim(),pw=$('#lvP').value,er=$('#lvE');er.textContent='Comprobando…';const x=usuarios()[u];
+     if(!x||await hashPw(pw,x.salt)!==x.hash){await new Promise(r=>setTimeout(r,700));er.textContent='Usuario o contraseña incorrectos.';return}
+     if(x.email&&String(x.email).toLowerCase()!==em){er.textContent='Ese usuario ya está vinculado a otro correo. Pide al administrador que lo cambie.';return}
+     const Lu={...usuarios(),[u]:{...x,email:em}};SES={u,exp:0};try{localStorage.removeItem('gemeloSes');sessionStorage.setItem('gemeloSes',JSON.stringify(SES))}catch(e2){}
+     extVinculando=true;try{put('usuarios',{list:Lu})}finally{extVinculando=false}L.dataset.st='';puerta();toast('Correo vinculado a '+u)};return}
+  }
+ }
+ if(yo()){const era=L.hidden;L.hidden=true;L.dataset.st='';pintaSes();if(!era)route();setTimeout(borrRecupera,400);extSemilla();gfAutoCopia();if(dispNuevo&&!DISP.puesto){DISP.puesto=1;setDisp(DISP.nombre);nombrarAparato(true)}return}
  L.hidden=false;const hay=Object.keys(usuarios()).length;
  if(L.dataset.st===(hay?'e':'c')&&$('#lgF'))return;L.dataset.st=hay?'e':'c';
  $('#lgBox').innerHTML=(hay?'<h2>Entrar</h2><p class="small mut">Aparato: <b>'+esc(DISP.nombre)+'</b></p>':'<h2>Crea el administrador</h2><p class="small">Es la primera vez que se abre la app con usuarios. Este primer usuario será <b>administrador</b>: podrá ver todo, cambiar Ajustes, aceptar importaciones, borrar y dar de alta a otros usuarios.</p>')
@@ -625,17 +657,21 @@ function cambiaPw(nombre){
 function abrirUsuario(nombre){
  const o=nombre?usuarios()[nombre]:{rol:'usuario',tabs:['hoy','agenda']};
  openDlg('Usuarios',nombre?'Editar '+nombre:'Nuevo usuario',
-  (nombre?'':f('usN','Usuario','text','autocapitalize="none" maxlength="30"')+f('usP','Contraseña (mínimo 6)','password','autocomplete="new-password"'))
+  (nombre?'':f('usN','Usuario','text','autocapitalize="none" maxlength="30"')+f('usP',window.GEMELO_ACCESO_EXTERNO?'Contraseña (opcional: se entra con el correo)':'Contraseña (mínimo 6)','password','autocomplete="new-password"'))
+  +f('usM',window.GEMELO_ACCESO_EXTERNO?'Correo con el que entra':'Correo (opcional)','email','autocapitalize="none" maxlength="80"')
   +sel('usR','Rol',[['usuario','Usuario: solo las pestañas que marques'],['movil','Solo insertar datos (móvil): ventas y compras de cada día'],['admin','Administrador: todo']])+'<p class="small mut" id="usMovH">Solo ve dos pantallas: «Día anterior» (total de ventas y compras de ayer, con check de pagado) e «Historial» (ver, corregir o añadir otros días). Esos datos van a GESTIÓN SIMULADA. No ve nada más ni puede importar.</p>'
   +'<div id="usTabs"><h3>Pestañas que verá</h3><p class="small mut">Podrá apuntar en ellas, pero no borrar compras ni documentos, ni entrar en Ajustes, ni importar.</p>'+TABS_USUARIO.map(([v,l])=>'<label class="chk"><input type="checkbox" class="usT" value="'+v+'"'+((o.tabs||[]).includes(v)?' checked':'')+'>'+esc(l)+'</label>').join('')+'</div><p class="small c-bad" id="usE"></p>',
   (nombre&&nombre!==SES.u?'<button type="button" id="usDel" class="bad">Borrar usuario</button>':'')+(nombre?'<button type="button" id="usPw">Cambiar contraseña</button>':'')+'<button value="cancel">Cancelar</button><button type="button" class="pri" id="usOk">Guardar</button>');
- sv('usR',o.rol);const tg=()=>{$('#usTabs').hidden=gv('usR')!=='usuario';$('#usMovH').hidden=gv('usR')!=='movil'};tg();$('#usR').onchange=tg;
+ sv('usR',o.rol);sv('usM',o.email||'');const tg=()=>{$('#usTabs').hidden=gv('usR')!=='usuario';$('#usMovH').hidden=gv('usR')!=='movil'};tg();$('#usR').onchange=tg;
  if($('#usPw'))$('#usPw').onclick=()=>cambiaPw(nombre);
  if($('#usDel'))$('#usDel').onclick=()=>{const L={...usuarios()};delete L[nombre];put('usuarios',{list:L});dlg.close();toast('Usuario '+nombre+' borrado')};
- $('#usOk').onclick=async()=>{const L={...usuarios()},rol=gv('usR'),tabs=[...document.querySelectorAll('.usT:checked')].map(x=>x.value),E=$('#usE');
+ $('#usOk').onclick=async()=>{const L={...usuarios()},rol=gv('usR'),tabs=[...document.querySelectorAll('.usT:checked')].map(x=>x.value),E=$('#usE'),em=$('#usM').value.trim().toLowerCase();
+  if(em&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em))return E.textContent='El correo no es válido.';
+  if(em&&Object.entries(L).some(([n,x])=>n!==nombre&&String(x.email||'').toLowerCase()===em))return E.textContent='Ese correo ya lo tiene otro usuario.';
+  if(window.GEMELO_ACCESO_EXTERNO&&!em)return E.textContent='Pon el correo con el que entrará.';
   if(rol==='usuario'&&!tabs.length)return E.textContent='Marca al menos una pestaña.';
-  if(nombre){if(nombre===SES.u&&rol!=='admin'&&!Object.entries(L).some(([n,x])=>n!==nombre&&x.rol==='admin'))return E.textContent='Tiene que quedar al menos un administrador.';L[nombre]={...o,rol,tabs:rol==='admin'?[]:rol==='movil'?['movil-dia','movil-hist']:tabs}}
-  else{const n=gv('usN'),p=$('#usP').value;if(!NOMOK.test(n))return E.textContent='Nombre de 2 a 30 letras o números.';if(L[n])return E.textContent='Ya existe ese usuario.';if(p.length<6)return E.textContent='Contraseña de al menos 6 caracteres.';L[n]=await nuevoUsuario(n,p,rol,rol==='movil'?['movil-dia','movil-hist']:tabs)}
+  if(nombre){if(nombre===SES.u&&rol!=='admin'&&!Object.entries(L).some(([n,x])=>n!==nombre&&x.rol==='admin'))return E.textContent='Tiene que quedar al menos un administrador.';L[nombre]={...o,rol,email:em||undefined,tabs:rol==='admin'?[]:rol==='movil'?['movil-dia','movil-hist']:tabs};if(!em)delete L[nombre].email}
+  else{const n=gv('usN'),p=$('#usP').value;if(!NOMOK.test(n))return E.textContent='Nombre de 2 a 30 letras o números.';if(L[n])return E.textContent='Ya existe ese usuario.';const ext=!!window.GEMELO_ACCESO_EXTERNO;if(!(ext&&!p)&&p.length<6)return E.textContent='Contraseña de al menos 6 caracteres.';L[n]=await nuevoUsuario(n,p||extPw(),rol,rol==='movil'?['movil-dia','movil-hist']:tabs);if(em)L[n].email=em}
   put('usuarios',{list:L});dlg.close();toast('Usuario guardado')};
 }
 const nomcol=()=>Object.fromEntries([...COLS.map(c=>[c[0],c[2]]),['ajustes','Ajustes'],['plan','Plan'],['usuarios','Usuarios']]);
@@ -646,7 +682,7 @@ function renderUsuarios(){
  if(!esAdmin()){box.innerHTML='<p class="small mut">Solo el administrador gestiona usuarios.</p>';return}
  const L=Object.entries(usuarios());
  box.innerHTML='<p class="small">Este aparato: <b>'+esc(DISP.nombre)+'</b> <button type="button" id="usAp">Cambiar nombre</button></p>'
-  +L.map(([n,x])=>'<div class="item"><div><b>'+esc(n)+'</b> <span class="chip c-'+(x.rol==='admin'?'ok':x.rol==='movil'?'dice':'pen')+'">'+(ROLN[x.rol]||'Usuario')+'</span>'+(x.rol!=='usuario'?'':'<div class="small mut">Ve: '+esc((x.tabs||[]).map(t=>VNAME[t]||t).join(', '))+'</div>')+'</div><button type="button" data-us="'+esc(n)+'">Editar</button></div>').join('')
+  +L.map(([n,x])=>'<div class="item"><div><b>'+esc(n)+'</b> <span class="chip c-'+(x.rol==='admin'?'ok':x.rol==='movil'?'dice':'pen')+'">'+(ROLN[x.rol]||'Usuario')+'</span>'+(x.email?' <span class="small mut">'+esc(x.email)+'</span>':'')+(x.rol!=='usuario'?'':'<div class="small mut">Ve: '+esc((x.tabs||[]).map(t=>VNAME[t]||t).join(', '))+'</div>')+'</div><button type="button" data-us="'+esc(n)+'">Editar</button></div>').join('')
   +'<div class="bar"><button type="button" class="pri" id="usNew">Añadir usuario</button></div>';
  const ap={};for(const m of Object.values(S.mt))if(m&&m.di&&(!ap[m.di]||ap[m.di].t<m.t))ap[m.di]=m;
  const apL=Object.values(ap).sort((a,b)=>b.t.localeCompare(a.t));
@@ -919,8 +955,13 @@ function renderGF(){
  $('#gfO').value=O;
  $('#gfT').innerHTML='<table class="stack"><thead><tr>'+(man?'<th>Orden</th>':'')+H.map(([k,t])=>'<th><button type="button" class="thsort" data-o="'+(k==='mesD'&&O==='mesD'?'mesA':k)+'" title="Ordenar por '+t.toLowerCase()+'">'+t+(O===k||(k==='mesD'&&O==='mesA')?(O==='mesA'?' ▲':' ▼'):'')+'</button></th>').join('')+'</tr></thead><tbody>'+L.map((g,i)=>'<tr data-g="'+esc(g.id)+'" style="cursor:pointer">'+(man?'<td style="white-space:nowrap"><button type="button" class="gfmv" data-mv="-1" aria-label="Subir"'+(i?'':' disabled')+'>↑</button> <button type="button" class="gfmv" data-mv="1" aria-label="Bajar"'+(i<L.length-1?'':' disabled')+'>↓</button></td>':'')+'<td><b>'+esc(g.nombre)+'</b>'+(g.ejemplo?' <span class="chip c-dice" style="font-size:12px;padding:1px 8px">ejemplo</span>':'')+(g.nota?'<div class="mut small">'+esc(g.nota)+'</div>':'')+'</td><td class="n">'+eur(num(g.importe)||0)+'</td><td>'+esc((PER.find(x=>x[0]===g.per)||PER[0])[1])+(g.per!=='mensual'?' <span class="mut small">· paga en '+MES[(num(g.mes)||1)-1]+'</span>':'')+'</td><td class="n"><b>'+eur((num(g.importe)||0)/perF(g.per))+'</b></td><td class="small">'+(g.desde?'desde '+esc(g.desde.split('-').reverse().join('/')):'')+(g.hasta?' hasta '+esc(g.hasta.split('-').reverse().join('/')):'')+'</td></tr>').join('')+'</tbody></table>';
  $('#gfM').innerHTML='<table class="stack"><thead><tr><th>Mes</th><th>Gasto prorrateado</th><th>Lo que se paga ese mes</th></tr></thead><tbody>'+MES.map((_,i)=>{const pr=gfMes(y,i+1),pg=L.reduce((a,g)=>a+gfPago(g,y,i+1),0);return '<tr><td>'+MESL[i]+'</td><td class="n">'+eur(pr)+'</td><td class="n'+(pg>pr*1.3?' neg':'')+'">'+eur(pg)+'</td></tr>'}).join('')+'</tbody></table>';
+ renderGfX(y);
 }
 $('#gfY').oninput=()=>render();
+function renderGfX(y){const box=$('#gfX');if(!box)return;const filas=MES.map((_,i)=>{const ym=y+'-'+pad(i+1),C=gfCruce(ym),pr=C.reduce((a,c)=>a+(c.pr||0),0),pg=C.reduce((a,c)=>a+c.pg,0);return{i,ym,C,pr,pg}});const hay=filas.some(x=>x.pg);
+ const cur=TODAY.slice(0,7),fc=filas.find(x=>x.ym===cur)||filas.filter(x=>x.pg).pop();
+ box.innerHTML=hay?'<table class="stack"><thead><tr><th>Mes</th><th>Previsto pagar</th><th>Pagado (móvil)</th><th>Diferencia</th></tr></thead><tbody>'+filas.map(x=>'<tr><td>'+MESL[x.i]+'</td><td class="n">'+eur(x.pr)+'</td><td class="n">'+(x.pg?eur(x.pg):'—')+'</td><td class="n '+(x.pg?(x.pg>x.pr+0.01?'neg':'pos'):'')+'">'+(x.pg?(x.pg-x.pr>=0?'+':'−')+eur(Math.abs(x.pg-x.pr)):'—')+'</td></tr>').join('')+'</tbody></table>'
+  +(fc?'<h3>'+MESL[fc.i]+' '+y+', partida a partida</h3><table class="stack"><thead><tr><th>Partida</th><th>Previsto</th><th>Pagado</th></tr></thead><tbody>'+fc.C.map(c=>'<tr><td>'+esc(c.k)+'</td><td class="n">'+(c.pr==null?'<span class="c-dice">no está en la lista</span>':eur(c.pr))+'</td><td class="n">'+(c.pg?eur(c.pg):'<span class="mut">sin pagar</span>')+'</td></tr>').join('')+'</tbody></table>':''):'<p class="small mut">Todavía no se ha apuntado ningún pago de gastos fijos en '+y+'.</p>'}
 $('#gfT').addEventListener('click',e=>{const so=e.target.closest('[data-o]');if(so){setGfOrd(so.dataset.o);return}const mv=e.target.closest('[data-mv]');const tr=e.target.closest('tr[data-g]');if(mv){if(tr)gfMover(tr.dataset.g,+mv.dataset.mv);return}if(tr)openGF(tr.dataset.g)});
 $('#gfO').onchange=e=>setGfOrd(e.target.value);
 $('#gfAdd').onclick=()=>openGF(null);
@@ -1013,7 +1054,7 @@ function simCalc(k,i,p,pc){
  const r=S.sim[k]||{},iv=pc.iv,md=sdMes(k),vI=num(r.ventas)??(md.n?md.v:pc.mes(i)),prop=num(r.ventas)==null&&!md.n,comp=num(r.compras)??(md.n?md.c:vI/iv*(1-pc.m)),ov=num(r.otrosVar)||0,base=vI/iv;
  return{vI,comp,ov,base,F:pc.Fm(i),ben:base-comp-ov-pc.Fm(i),mg:base?(base-comp-ov)/base*100:null,prop:prop&&num(r.compras)==null,md,r};
 }
-function sdResumen(y){const M=MES.map((_,i)=>[i,sdMes(y+'-'+pad(i+1))]).filter(([,m])=>m.n);return '<h3>Datos diarios del móvil de '+y+'</h3><p class="mut small">Lo que se apunta en «Día anterior» e «Historial». Si un mes tiene datos del móvil y no has escrito cifras a mano, la simulación usa la suma de esos días (marcado «móvil»). Lo que escribas a mano en un mes manda sobre esto.</p>'+(M.length?'<table class="stack"><thead><tr><th>Mes</th><th>Días</th><th>Ventas</th><th>Compras</th><th>Sin pagar</th></tr></thead><tbody>'+M.map(([i,m])=>'<tr><td>'+MESL[i]+'</td><td class="n">'+m.n+'</td><td class="n">'+eur(m.v)+'</td><td class="n">'+eur(m.c)+'</td><td class="n">'+(m.pend?'<span class="c-bad">'+eur(m.pend)+'</span>':'—')+'</td></tr>').join('')+'</tbody></table>':'<p class="small mut">Todavía no hay datos del móvil en '+y+'.</p>')+'<div class="bar"><a href="#movil-hist">Ver el historial día a día</a></div>'}
+function sdResumen(y){const M=MES.map((_,i)=>[i,sdMes(y+'-'+pad(i+1))]).filter(([,m])=>m.n);return '<h3>Datos diarios del móvil de '+y+'</h3><p class="mut small">Lo que se apunta en «Día anterior» e «Historial». Si un mes tiene datos del móvil y no has escrito cifras a mano, la simulación usa la suma de esos días (marcado «móvil»). Lo que escribas a mano en un mes manda sobre esto.</p>'+(M.length?'<table class="stack"><thead><tr><th>Mes</th><th>Días</th><th>Ventas</th><th>Compras</th><th>Sin pagar</th><th>Gastos fijos pagados</th></tr></thead><tbody>'+M.map(([i,m])=>'<tr><td>'+MESL[i]+'</td><td class="n">'+m.n+'</td><td class="n">'+eur(m.v)+'</td><td class="n">'+eur(m.c)+'</td><td class="n">'+(m.pend?'<span class="c-bad">'+eur(m.pend)+'</span>':'—')+'</td><td class="n">'+(m.g?eur(m.g):'—')+'</td></tr>').join('')+'</tbody></table>':'<p class="small mut">Todavía no hay datos del móvil en '+y+'.</p>')+'<div class="bar"><a href="#movil-hist">Ver el historial día a día</a></div>'}
 function renderSim(y,p,pc){
  $('#salSim').innerHTML='<h3 style="margin-top:0">Ventas y compras simuladas de '+y+'</h3><p class="mut small">Pulsa un mes para escribir tus cifras. Los meses que no toques llevan el mínimo para ganar '+e0(pc.B)+' de beneficio ese mes (ventas y compras según el margen) y salen más claros en el gráfico.</p><div class="bar"><button type="button" id="simReset">Borrar las cifras simuladas de '+y+'</button></div><table class="stack"><thead><tr><th>Mes</th><th>Ventas simuladas</th><th>Compras simuladas</th><th>Gastos fijos</th><th>Beneficio</th><th>Margen</th><th>Ventas reales</th></tr></thead><tbody>'+
  salData.map((x,i)=>'<tr data-s="'+y+'-'+pad(i+1)+'" style="cursor:pointer"><td>'+MESL[i]+(x.prop?' <span class="mut small">mínimo</span>':'')+(x.sc.md.n&&!(num(x.sc.r.ventas)!=null&&num(x.sc.r.compras)!=null)?' <span class="chip c-dice" style="font-size:11px;padding:1px 7px">móvil · '+x.sc.md.n+(x.sc.md.n===1?' día':' días')+'</span>':'')+'</td><td class="n">'+eur(x.v)+'</td><td class="n">'+eur(x.sc.comp+x.sc.ov)+'</td><td class="n">'+eur(x.sc.F)+'</td><td class="n '+(x.ben>=0?'pos':'neg')+'">'+eur(x.ben)+'</td><td class="n">'+(x.sc.mg==null?'—':Math.round(x.sc.mg)+' %')+'</td><td class="n">'+(x.real!=null?eur(x.real):'<span class="mut">—</span>')+'</td></tr>').join('')+'</tbody></table>'+sdResumen(y);
@@ -1329,7 +1370,7 @@ const semMover=n=>{const d=pd(semLunes);d.setDate(d.getDate()+7*n);semLunes=iso(
 $('#smPrev').onclick=()=>semMover(-1);$('#smNext').onclick=()=>semMover(1);
 $('#smHoy').onclick=()=>{const d=pd(TODAY);d.setDate(d.getDate()-((d.getDay()+6)%7));semLunes=iso(d);$('#smDias').dataset.k='';render()};
 // ---------- datos diarios del móvil (rol Solo insertar datos) ----------
-// Documento sd:AAAA-MM-DD = {v,c,pag?,vl:[{i,n?}],cl:[{p,i,pag?}]}. v y c son los totales; vl/cl las líneas (opcionales en datos antiguos).
+// Documento sd:AAAA-MM-DD = {v,c,g?,pag?,vl:[{i,n?}],cl:[{p,i,pag?}],gl?:[{k,i}]}. g/gl = pagos de gastos fijos. v y c son los totales; vl/cl las líneas (opcionales en datos antiguos).
 const sdNum=t=>{t=String(t??'').trim();if(!t)return null;const n=t.split('+').reduce((a,v)=>a+(num(v.trim())||0),0);return isFinite(n)?r2(n):null};
 const ayer=()=>{const d=pd(TODAY);d.setDate(d.getDate()-1);return iso(d)};
 const DOWL=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
@@ -1337,29 +1378,46 @@ const diaL=f=>{const d=pd(f);return DOWL[d.getDay()]+' '+d.getDate()+' de '+MESL
 const sdTxt=v=>v==null||v===''?'':String(v).replace('.',',');
 const sdVL=x=>x?(Array.isArray(x.vl)?x.vl:(num(x.v)?[{i:num(x.v)}]:[])):[];
 const sdCL=x=>x?(Array.isArray(x.cl)?x.cl:(num(x.c)?[{p:'',i:num(x.c),pag:!!x.pag}]:[])):[];
+const sdGL=x=>x&&Array.isArray(x.gl)?x.gl:[];
+const gfNorm=t=>String(t||'').trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const sdConceptos=f=>{const y=(f||TODAY).slice(0,4);return [...new Set(gfList().filter(g=>gfEnAnyo(g,y)).map(g=>g.nombre).concat(Object.values(S.sd).flatMap(x=>sdGL(x).map(l=>l.k))).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'es'))};
+function gfCruce(ym){const y=ym.slice(0,4),m=+ym.slice(5,7),pag={},nom={},prv={};for(const[f,x]of Object.entries(S.sd))if(f.startsWith(ym))for(const l of sdGL(x)){const k=gfNorm(l.k);pag[k]=(pag[k]||0)+(num(l.i)||0);nom[k]=nom[k]||l.k}
+ for(const g of gfList()){if(!gfActivo(g,ym))continue;const k=gfNorm(g.nombre);if(!prv[k])prv[k]={k:g.nombre,pr:0};prv[k].pr+=gfPago(g,y,m)}
+ const out=[];for(const[k,c]of Object.entries(prv)){if(!c.pr&&!pag[k])continue;out.push({k:c.k,pr:r2(c.pr),pg:r2(pag[k]||0)});delete pag[k]}
+ for(const[k,v]of Object.entries(pag))out.push({k:nom[k],pr:null,pg:r2(v)});return out}
 const sdPend=x=>sdCL(x).filter(l=>!l.pag).reduce((a,l)=>a+(num(l.i)||0),0);
 const sdProvs=()=>[...new Set(Object.values(S.sd).flatMap(x=>sdCL(x).map(l=>l.p)).concat(Object.values(S.fac).map(x=>x.prov)).filter(Boolean))].sort();
 const sdLV=(l={})=>'<div class="sdL" data-t="v"><input data-k="i" inputmode="decimal" placeholder="Importe €" value="'+esc(sdTxt(l.i))+'" aria-label="Importe de la venta"><input data-k="n" placeholder="Nota (opcional)" value="'+esc(l.n||'')+'" aria-label="Nota"><button type="button" class="sdX" aria-label="Quitar línea">×</button></div>';
+const sdLG=(l={})=>'<div class="sdL" data-t="g"><input data-k="k" list="sdGL" placeholder="Concepto (luz, alquiler…)" value="'+esc(l.k||'')+'" aria-label="Concepto del gasto fijo"><input data-k="i" inputmode="decimal" placeholder="Importe €" value="'+esc(sdTxt(l.i))+'" aria-label="Importe del pago"><button type="button" class="sdX" aria-label="Quitar línea">×</button></div>';
 const sdLC=(l={})=>'<div class="sdL" data-t="c"><input data-k="p" list="sdPL" placeholder="Proveedor" value="'+esc(l.p||'')+'" aria-label="Proveedor"><input data-k="i" inputmode="decimal" placeholder="Importe €" value="'+esc(sdTxt(l.i))+'" aria-label="Importe de la compra"><label class="chk"><input type="checkbox" data-k="pag"'+(l.pag?' checked':'')+'>Pagado</label><button type="button" class="sdX" aria-label="Quitar línea">×</button></div>';
-function sdEdPinta(box,x,lbl){const vl=sdVL(x),cl=sdCL(x);
+function sdEdPinta(box,x,lbl){const vl=sdVL(x),cl=sdCL(x),gl=sdGL(x),f=box.id==='mdE'?ayer():$('#mhD').value;box.dataset.f=f||'';
  box.innerHTML='<div class="mdBox"><div class="sdH"><b>Total ventas '+lbl+'</b><b data-sum="v"></b></div><div data-ls="v">'+(vl.length?vl:[{}]).map(sdLV).join('')+'</div><button type="button" data-add="v">+ Añadir venta</button></div>'
-  +'<div class="mdBox"><div class="sdH"><b>Compras '+lbl+'</b><b data-sum="c"></b></div><div data-ls="c">'+(cl.length?cl:[{}]).map(sdLC).join('')+'</div><button type="button" data-add="c">+ Añadir compra</button></div><datalist id="sdPL">'+sdProvs().map(p=>'<option value="'+esc(p)+'">').join('')+'</datalist>';
+  +'<div class="mdBox"><div class="sdH"><b>Compras '+lbl+'</b><b data-sum="c"></b></div><div data-ls="c">'+(cl.length?cl:[{}]).map(sdLC).join('')+'</div><button type="button" data-add="c">+ Añadir compra</button></div>'
+  +'<div class="mdBox"><div class="sdH"><b>Pagos de gastos fijos</b><b data-sum="g"></b></div><div data-ls="g">'+(gl.length?gl:[{}]).map(sdLG).join('')+'</div><button type="button" data-add="g">+ Añadir pago</button><div data-cruce class="small"></div></div>'
+  +'<datalist id="sdPL">'+sdProvs().map(p=>'<option value="'+esc(p)+'">').join('')+'</datalist><datalist id="sdGL">'+sdConceptos(f).map(p=>'<option value="'+esc(p)+'">').join('')+'</datalist>';
  sdEdSuma(box)}
 function sdEdLee(box){const vl=[],cl=[];
  box.querySelectorAll('.sdL[data-t=v]').forEach(r=>{const i=sdNum(r.querySelector('[data-k=i]').value),n=r.querySelector('[data-k=n]').value.trim();if(i!=null){const o={i};if(n)o.n=n.slice(0,60);vl.push(o)}});
  box.querySelectorAll('.sdL[data-t=c]').forEach(r=>{const i=sdNum(r.querySelector('[data-k=i]').value),p=r.querySelector('[data-k=p]').value.trim().slice(0,60),pg=r.querySelector('[data-k=pag]').checked;if(i!=null){const o={p,i};if(pg)o.pag=true;cl.push(o)}});
- return{vl,cl}}
-function sdEdSuma(box){const{vl,cl}=sdEdLee(box);const sv=vl.reduce((a,l)=>a+l.i,0),sc=cl.reduce((a,l)=>a+l.i,0);box.querySelector('[data-sum=v]').textContent=eur(r2(sv));box.querySelector('[data-sum=c]').textContent=eur(r2(sc))}
+ const gl=[];box.querySelectorAll('.sdL[data-t=g]').forEach(r=>{const i=sdNum(r.querySelector('[data-k=i]').value),k=r.querySelector('[data-k=k]').value.trim().slice(0,60);if(i!=null)gl.push({k,i})});
+ return{vl,cl,gl}}
+function sdEdSuma(box){const{vl,cl,gl}=sdEdLee(box);const sv=vl.reduce((a,l)=>a+l.i,0),sc=cl.reduce((a,l)=>a+l.i,0),sg=gl.reduce((a,l)=>a+l.i,0);box.querySelector('[data-sum=v]').textContent=eur(r2(sv));box.querySelector('[data-sum=c]').textContent=eur(r2(sc));box.querySelector('[data-sum=g]').textContent=eur(r2(sg));
+ const f=box.dataset.f,cz=box.querySelector('[data-cruce]');if(!f||!cz)return;const ym=f.slice(0,7),guard=S.sd[f]?sdGL(S.sd[f]):[];
+ const C=gfCruce(ym).map(c=>{const k=gfNorm(c.k),ya=guard.filter(l=>gfNorm(l.k)===k).reduce((a,l)=>a+(num(l.i)||0),0),ahora=gl.filter(l=>gfNorm(l.k)===k).reduce((a,l)=>a+l.i,0);return{...c,pg:r2(c.pg-ya+ahora)}});
+ for(const l of gl){const k=gfNorm(l.k);if(l.k&&!C.some(c=>gfNorm(c.k)===k))C.push({k:l.k,pr:null,pg:l.i})}
+ cz.innerHTML=C.length?'<b>Previsión de '+MESL[+ym.slice(5)-1].toLowerCase()+' frente a lo pagado</b><table class="small" style="margin-top:4px"><tbody>'+C.map(c=>'<tr><td>'+esc(c.k)+'</td><td class="n">'+(c.pr==null?'<span class="c-dice">no está en la previsión</span>':'previsto '+eur(c.pr))+'</td><td class="n">'+(c.pg?(c.pr!=null&&Math.abs(c.pg-c.pr)<0.01?'<span class="c-ok">✓ pagado</span>':'pagado '+eur(c.pg)):'<span class="mut">sin pagar</span>')+'</td></tr>').join('')+'</tbody></table>':''}
 for(const id of['#mdE','#mhE']){const box=$(id);
  box.addEventListener('input',()=>sdEdSuma(box));
- box.addEventListener('click',e=>{const ad=e.target.closest('[data-add]');if(ad){const ls=box.querySelector('[data-ls='+ad.dataset.add+']');ls.insertAdjacentHTML('beforeend',ad.dataset.add==='v'?sdLV():sdLC());const ins=ls.lastElementChild.querySelector('input');ins&&ins.focus();return}
+ box.addEventListener('click',e=>{const ad=e.target.closest('[data-add]');if(ad){const ls=box.querySelector('[data-ls='+ad.dataset.add+']');ls.insertAdjacentHTML('beforeend',ad.dataset.add==='v'?sdLV():ad.dataset.add==='g'?sdLG():sdLC());const ins=ls.lastElementChild.querySelector('input');ins&&ins.focus();return}
   const x=e.target.closest('.sdX');if(x){const row=x.closest('.sdL'),ls=row.parentElement;if(ls.children.length>1)row.remove();else row.querySelectorAll('input').forEach(i=>i.type==='checkbox'?i.checked=false:i.value='');sdEdSuma(box)}})}
 function sdGuardar(f,box){
  if(!f)return toast('Elige el día');const{vl,cl}=sdEdLee(box);
- if(!vl.length&&!cl.length){if(S.sd[f]){const prev=S.sd[f];put('sd:'+f,null);toast('Día borrado',()=>put('sd:'+f,prev))}else toast('Escribe al menos un importe');return false}
+ const gl=sdEdLee(box).gl;
+ if(!vl.length&&!cl.length&&!gl.length){if(S.sd[f]){const prev=S.sd[f];put('sd:'+f,null);toast('Día borrado',()=>put('sd:'+f,prev))}else toast('Escribe al menos un importe');return false}
  if(cl.some(l=>!l.p)){toast('Pon el proveedor en cada compra');const r=[...box.querySelectorAll('.sdL[data-t=c]')].find(r=>sdNum(r.querySelector('[data-k=i]').value)!=null&&!r.querySelector('[data-k=p]').value.trim());r&&r.querySelector('[data-k=p]').focus();return false}
- const c=r2(cl.reduce((a,l)=>a+l.i,0)),o={v:r2(vl.reduce((a,l)=>a+l.i,0)),c,vl,cl};if(c&&cl.every(l=>l.pag))o.pag=true;put('sd:'+f,o);toast('Guardado: '+diaL(f));return true}
-function sdMes(k){let v=0,c=0,n=0,pend=0;for(const[f,x]of Object.entries(S.sd))if(f.startsWith(k)&&x){v+=num(x.v)||0;c+=num(x.c)||0;n++;pend+=sdPend(x)}return{v:r2(v),c:r2(c),n,pend:r2(pend)}}
+ if(gl.some(l=>!l.k)){toast('Pon el concepto en cada pago de gasto fijo');const r=[...box.querySelectorAll('.sdL[data-t=g]')].find(r=>sdNum(r.querySelector('[data-k=i]').value)!=null&&!r.querySelector('[data-k=k]').value.trim());r&&r.querySelector('[data-k=k]').focus();return false}
+ const c=r2(cl.reduce((a,l)=>a+l.i,0)),o={v:r2(vl.reduce((a,l)=>a+l.i,0)),c,vl,cl};if(gl.length){o.gl=gl;o.g=r2(gl.reduce((a,l)=>a+l.i,0))}if(c&&cl.every(l=>l.pag))o.pag=true;put('sd:'+f,o);toast('Guardado: '+diaL(f));return true}
+function sdMes(k){let v=0,c=0,g=0,n=0,pend=0;for(const[f,x]of Object.entries(S.sd))if(f.startsWith(k)&&x){v+=num(x.v)||0;c+=num(x.c)||0;g+=num(x.g)||0;n++;pend+=sdPend(x)}return{v:r2(v),c:r2(c),g:r2(g),n,pend:r2(pend)}}
 let mdCargado='',mhCargado='';
 function renderMovDia(){const f=ayer();$('#mdFecha').textContent=diaL(f).replace(/^./,m=>m.toUpperCase())+(S.sd[f]?' · ya apuntado':'');
  const sig=f+JSON.stringify(S.sd[f]||null);if(!$('#v-movil-dia').contains(document.activeElement)&&sig!==mdCargado){mdCargado=sig;sdEdPinta($('#mdE'),S.sd[f],'día anterior')}}
@@ -1369,7 +1427,7 @@ function renderMovHist(){
  if(!$('#mhD').value)mhCarga(ayer());if(!$('#mhM').value)$('#mhM').value=TODAY.slice(0,7);
  const f=$('#mhD').value;if(!$('#v-movil-hist').contains(document.activeElement)&&f+JSON.stringify(S.sd[f]||null)!==mhCargado)mhCarga(f);
  const k=$('#mhM').value,L=Object.entries(S.sd).filter(([f,x])=>x&&f.startsWith(k)).sort((a,b)=>b[0].localeCompare(a[0])),t=sdMes(k);
- $('#mhList').innerHTML=L.length?'<table class="small"><thead><tr><th>Día</th><th class="n">Ventas</th><th class="n">Compras</th><th>Pagado</th></tr></thead><tbody>'+L.map(([f,x])=>{const cl=sdCL(x),pe=sdPend(x),pv=[...new Set(cl.map(l=>l.p).filter(Boolean))];return '<tr data-sdf="'+f+'" style="cursor:pointer"><td>'+DOWL[pd(f).getDay()].slice(0,3)+' '+fmt(f)+'<br><span class="mut">'+sdVL(x).length+(sdVL(x).length===1?' venta':' ventas')+'</span></td><td class="n">'+eur(num(x.v)||0)+'</td><td class="n">'+eur(num(x.c)||0)+(pv.length?'<br><span class="mut">'+esc(pv.join(', '))+'</span>':'')+'</td><td>'+(cl.length?(pe?'<span class="c-bad">Falta '+eur(r2(pe))+'</span>':'<span class="c-ok">Sí</span>'):'—')+'</td></tr>'}).join('')+'</tbody><tfoot><tr><th>'+t.n+(t.n===1?' día':' días')+'</th><th class="n">'+eur(t.v)+'</th><th class="n">'+eur(t.c)+'</th><th>'+(t.pend?'<span class="c-bad">'+eur(t.pend)+' sin pagar</span>':'')+'</th></tr></tfoot></table>':'<p class="small mut">No hay días apuntados en este mes.</p>';
+ $('#mhList').innerHTML=L.length?'<table class="small"><thead><tr><th>Día</th><th class="n">Ventas</th><th class="n">Compras</th><th>Pagado</th><th class="n">Fijos</th></tr></thead><tbody>'+L.map(([f,x])=>{const cl=sdCL(x),pe=sdPend(x),pv=[...new Set(cl.map(l=>l.p).filter(Boolean))];return '<tr data-sdf="'+f+'" style="cursor:pointer"><td>'+DOWL[pd(f).getDay()].slice(0,3)+' '+fmt(f)+'<br><span class="mut">'+sdVL(x).length+(sdVL(x).length===1?' venta':' ventas')+'</span></td><td class="n">'+eur(num(x.v)||0)+'</td><td class="n">'+eur(num(x.c)||0)+(pv.length?'<br><span class="mut">'+esc(pv.join(', '))+'</span>':'')+'</td><td>'+(cl.length?(pe?'<span class="c-bad">Falta '+eur(r2(pe))+'</span>':'<span class="c-ok">Sí</span>'):'—')+'</td><td class="n">'+(num(x.g)?eur(num(x.g))+'<br><span class="mut">'+esc(sdGL(x).map(l=>l.k).join(', '))+'</span>':'—')+'</td></tr>'}).join('')+'</tbody><tfoot><tr><th>'+t.n+(t.n===1?' día':' días')+'</th><th class="n">'+eur(t.v)+'</th><th class="n">'+eur(t.c)+'</th><th>'+(t.pend?'<span class="c-bad">'+eur(t.pend)+' sin pagar</span>':'')+'</th><th class="n">'+eur(t.g)+'</th></tr></tfoot></table>':'<p class="small mut">No hay días apuntados en este mes.</p>';
 }
 $('#mhD').addEventListener('change',()=>mhCarga($('#mhD').value));
 $('#mhM').addEventListener('change',()=>render());
@@ -1653,6 +1711,10 @@ if(standalone())$('#instBtn').hidden=true;
 
 // ---------- versiones ----------
 const VERSIONES=[
+ ['2.25','01/12/2026','Edición Firebase: si entras con un correo que aún no tiene usuario, puedes vincularlo una vez con tu usuario y contraseña antiguos del Gemelo («Vincular con mi usuario del Gemelo»); después se entra solo con el correo. En Claude todo sigue igual.'],
+ ['2.24','01/12/2026','Cada usuario puede tener un correo (campo nuevo en Usuarios). Preparado para la edición Firebase: allí se entra una sola vez con el correo y el Gemelo reconoce al usuario por ese correo, sin pedir su usuario y contraseña; «Cerrar sesión» cierra también la de Firebase. En Claude todo sigue igual.'],
+ ['2.23','01/12/2026','Usuario «Solo insertar datos»: pantalla del móvil más compacta (cabecera, títulos, textos y casillas más pequeños) y sin el botón «Instalar en el teléfono». La versión sigue visible arriba.'],
+ ['2.22','01/12/2026','«Día anterior» e «Historial»: nuevo cuadro «Pagos de gastos fijos» después de las compras, con varias líneas de concepto e importe. Los conceptos se eligen de un desplegable con las partidas de GASTOS FIJOS y los que ya se han usado; los proveedores, igual, con los que se van metiendo. Debajo se ve la previsión del mes frente a lo pagado, partida a partida. En GASTOS FIJOS hay una tabla nueva «Pagado frente a previsto» por meses y por partida, y el historial y GESTIÓN SIMULADA muestran los gastos fijos pagados.'],
  ['2.21','01/12/2026','Aviso de actualización: cada pocos minutos (y al volver a la app) se comprueba si hay versión nueva; si la hay, sale arriba «Actualización disponible» con el botón «Actualizar ahora». Lo que estés escribiendo en Hoy, Día anterior e Historial se guarda en el aparato al momento y se recupera al volver a abrir, también tras una actualización o si se cierra la app; luego solo hay que revisarlo y pulsar Guardar. La versión sigue siempre visible arriba.'],
  ['2.20','01/12/2026','«Día anterior» e «Historial» (usuario Solo insertar datos): ahora se pueden meter varias líneas de ventas (importe y nota opcional) y varias de compras, cada compra con su proveedor (obligatorio, con sugerencias de los ya usados), importe y check de pagado. Se ven los totales al momento. El historial muestra los proveedores de cada día y cuánto falta por pagar. Los días guardados antes siguen igual.'],
  ['2.19','01/12/2026','El usuario «Solo insertar datos» ahora ve dos pantallas: «Día anterior» (total de ventas y compras de ayer en euros, con check de pagado) e «Historial» (ver, corregir, añadir o borrar otros días, con totales del mes y lo que queda sin pagar). Esos datos van a GESTIÓN SIMULADA: cada mes con datos del móvil usa su suma como ventas y compras simuladas (salvo que escribas cifras a mano) y hay una tabla resumen por meses. Las dos pantallas están en el grupo GESTIÓN SIMULADA para el administrador.'],
@@ -1714,8 +1776,8 @@ function borrRecupera(){if(borrHecho||!yo())return;borrHecho=true;let o=null;try
  if(o.view&&vistasPermitidas().includes(o.view)&&o.view!==view)location.hash=o.view;
  for(const[id,v]of Object.entries(o.vals||{})){const el=document.getElementById(id);if(!el)continue;if(el.type==='checkbox'){if(el.checked!==v){el.checked=v;n++}}else if(el.value!==v&&v!==''){el.value=v;n++;if(['hE','hT','hZ','hC','h21'].includes(id))hoyHold=true}}
  if(o.cModo&&typeof cModo!=='undefined'){cModo=o.cModo;pintaModo()}
- const md=o.sd&&o.sd.md;if(md&&md.f===ayer()&&(md.vl.length||md.cl.length)&&JSON.stringify({vl:md.vl,cl:md.cl})!==JSON.stringify({vl:sdVL(S.sd[md.f]),cl:sdCL(S.sd[md.f])})){sdEdPinta($('#mdE'),md,'día anterior');mdCargado=md.f+JSON.stringify(S.sd[md.f]||null);n++}
- const mh=o.sd&&o.sd.mh;if(mh&&mh.f&&(mh.vl.length||mh.cl.length)&&JSON.stringify({vl:mh.vl,cl:mh.cl})!==JSON.stringify({vl:sdVL(S.sd[mh.f]),cl:sdCL(S.sd[mh.f])})){$('#mhD').value=mh.f;sdEdPinta($('#mhE'),mh,'del día');mhCargado=mh.f+JSON.stringify(S.sd[mh.f]||null);$('#mhDel').hidden=!S.sd[mh.f];n++}
+ const md=o.sd&&o.sd.md;if(md&&md.f===ayer()&&(md.vl.length||md.cl.length||(md.gl||[]).length)&&JSON.stringify({vl:md.vl,cl:md.cl,gl:md.gl||[]})!==JSON.stringify({vl:sdVL(S.sd[md.f]),cl:sdCL(S.sd[md.f]),gl:sdGL(S.sd[md.f])})){sdEdPinta($('#mdE'),md,'día anterior');mdCargado=md.f+JSON.stringify(S.sd[md.f]||null);n++}
+ const mh=o.sd&&o.sd.mh;if(mh&&mh.f&&(mh.vl.length||mh.cl.length||(mh.gl||[]).length)&&JSON.stringify({vl:mh.vl,cl:mh.cl,gl:mh.gl||[]})!==JSON.stringify({vl:sdVL(S.sd[mh.f]),cl:sdCL(S.sd[mh.f]),gl:sdGL(S.sd[mh.f])})){$('#mhD').value=mh.f;sdEdPinta($('#mhE'),mh,'del día');mhCargado=mh.f+JSON.stringify(S.sd[mh.f]||null);$('#mhDel').hidden=!S.sd[mh.f];n++}
  try{hoyTot()}catch(e){}
  if(n)toast('He recuperado lo que estabas escribiendo'+(o.ver&&o.ver!==VERSIONES[0][0]?' antes de actualizar a la versión '+VERSIONES[0][0]:'')+'. Revísalo y pulsa Guardar.')}
 // Para la edición Firebase: su adaptador llama a esto antes de recargar.

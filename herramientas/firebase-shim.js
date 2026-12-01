@@ -8,7 +8,7 @@
  */
 (function () {
   'use strict';
-  var EDICION = '1.1';
+  var EDICION = '1.2';
   var SDK = 'https://www.gstatic.com/firebasejs/10.14.1/';
   var TIENDA = 'tienda';
   var cfg = window.FIREBASE_CONFIG;
@@ -84,6 +84,8 @@
   }
 
   function botonSalir(fb) {
+    window.gemeloSalirExterno = function () { return fb.authM.signOut(fb.auth).then(function () { location.reload(); }); };
+    return; // el botón «Salir» del propio Gemelo cierra la sesión de Firebase
     if (document.getElementById('fbSal')) return;
     var s = document.createElement('button'); s.id = 'fbSal'; s.type = 'button';
     s.textContent = 'Salir de Firebase';
@@ -235,7 +237,10 @@
     use: function (name) {
       if (!cfg) return Promise.resolve(null);
       if (name === 'downloads') return Promise.resolve(downloads);
-      if (name === 'db') return sesion().then(function (s) { return hacerDb(s.fb); }).catch(function () { return null; });
+      if (name === 'db') return sesion().then(function (s) {
+        window.GEMELO_ACCESO_EXTERNO = { email: String(s.user.email || '').toLowerCase() };
+        return hacerDb(s.fb);
+      }).catch(function () { return null; });
       if (name === 'user') return sesion().then(function () {
         return { id: function () { return Promise.resolve(TIENDA); }, isOwner: function () { return Promise.resolve(true); } };
       }).catch(function () { return null; });

@@ -1,0 +1,3 @@
+android/firma.keystore
+*.keystore
+android/build/

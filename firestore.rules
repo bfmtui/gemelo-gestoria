@@ -1,21 +1,12 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    // Solo los correos de esta lista pueden leer y escribir los datos de la tienda.
-    // Para dar acceso a otra persona: créale usuario en Authentication y añade aquí su correo.
+    // Copia de ejemplo. Las reglas reales (con los correos autorizados) están solo en la consola de Firebase.
     function autorizado() {
       return request.auth != null
-        && request.auth.token.email.lower() in [
-          'bfmtui@gmail.com',
-          'kelyup@gmail.com'
-        ];
+        && request.auth.token.email.lower() in ['correo1@ejemplo.com', 'correo2@ejemplo.com'];
     }
-    match /data/users/tienda/{doc} {
-      allow read, write: if autorizado();
-    }
-    // Todo lo demás, cerrado
-    match /{document=**} {
-      allow read, write: if false;
-    }
+    match /data/users/tienda/{doc} { allow read, write: if autorizado(); }
+    match /{document=**} { allow read, write: if false; }
   }
 }
