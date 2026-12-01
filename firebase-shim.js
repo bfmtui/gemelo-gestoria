@@ -8,7 +8,7 @@
  */
 (function () {
   'use strict';
-  var EDICION = '1.0';
+  var EDICION = '1.1';
   var SDK = 'https://www.gstatic.com/firebasejs/10.14.1/';
   var TIENDA = 'tienda';
   var cfg = window.FIREBASE_CONFIG;
@@ -148,6 +148,10 @@
   }
   var downloads = {
     save: function (o) {
+      if (o.url && o.data == null) {
+        return fetch(o.url, { cache: 'no-store' }).then(function (r) { return r.arrayBuffer(); })
+          .then(function (b) { return downloads.save({ filename: o.filename, data: new Uint8Array(b) }); });
+      }
       var data = o.data, name = o.filename || 'archivo';
       var u8;
       if (typeof data === 'string') u8 = new TextEncoder().encode(data);
@@ -169,6 +173,52 @@
   };
 
   window.GEMELO_EDICION = 'Firebase ' + EDICION;
+  window.GEMELO_SIN_AVISO_PROPIO = true; // el aviso de actualización lo da este adaptador
+
+  // ---------- aviso de actualización disponible ----------
+  // build.py deja en la página window.GEMELO_BUILD = {gemelo, firebase, apk} y publica lo mismo en version.json.
+  var avisado = false;
+  function apkInstalada() { try { return window.GemeloAndroid ? String(window.GemeloAndroid.version()) : ''; } catch (e) { return ''; } }
+  function pintarAviso(txt, boton, accion) {
+    var b = document.getElementById('fbUpd');
+    if (!b) {
+      b = document.createElement('div'); b.id = 'fbUpd'; b.setAttribute('role', 'status');
+      b.style.cssText = 'position:fixed;left:10px;right:10px;top:10px;z-index:99998;display:flex;gap:10px;align-items:center;justify-content:space-between;'
+        + 'background:#c2185b;color:#fff;padding:12px 14px;border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.3);font:15px/1.4 system-ui,sans-serif;max-width:640px;margin:auto';
+      document.body.appendChild(b);
+    }
+    b.innerHTML = '';
+    var t = document.createElement('span'); t.textContent = txt; b.appendChild(t);
+    var k = document.createElement('button'); k.type = 'button'; k.textContent = boton;
+    k.style.cssText = 'flex:none;background:#fff;color:#c2185b;border:0;border-radius:9px;padding:10px 14px;font-weight:700;font-size:15px;cursor:pointer';
+    k.onclick = accion; b.appendChild(k);
+  }
+  function actualizar() {
+    var antes = window.gemeloAntesDeActualizar;
+    Promise.resolve(typeof antes === 'function' ? antes() : null).catch(function () {})
+      .then(function () { location.reload(); });
+  }
+  function comprobarVersion() {
+    var B = window.GEMELO_BUILD; if (!B || avisado) return;
+    fetch('version.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (v) {
+      if (!v) return;
+      if (v.gemelo !== B.gemelo || v.firebase !== B.firebase) {
+        avisado = true;
+        pintarAviso('Actualización disponible: versión ' + v.gemelo + ' · Firebase ' + v.firebase + '. Tus datos se guardan antes de actualizar.', 'Actualizar', actualizar);
+        return;
+      }
+      var a = apkInstalada();
+      if (a && v.apk && a !== v.apk) {
+        avisado = true;
+        pintarAviso('Hay una versión nueva de la app Android (' + v.apk + '). Tienes la ' + a + '.', 'Descargar', function () {
+          downloads.save({ filename: 'GemeloGestoria-v' + v.apk + '.apk', data: null, url: v.apk_url });
+        });
+      }
+    }).catch(function () {});
+  }
+  setTimeout(comprobarVersion, 15000);
+  setInterval(comprobarVersion, 5 * 60 * 1000);
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) comprobarVersion(); });
   // Muestra la edición junto al número de versión del Gemelo
   function marcarVersion() {
     var v = document.getElementById('verBtn');

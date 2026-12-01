@@ -13,9 +13,17 @@ def rep(old, new, count=1):
         print('AVISO: no encontrado ->', old[:70]); return
     h = h.replace(old, new, count)
 
+# Versiones: la del Gemelo (de su historial), la de la edición Firebase (del adaptador) y la del APK
+import json
+gem = re.search(r"\[\s*'(\d+\.\d+)'\s*,\s*'\d\d/\d\d/\d{4}'", h).group(1)
+fbv = re.search(r"var EDICION = '([\d.]+)'", open(os.path.join(here, 'firebase-shim.js'), encoding='utf-8').read()).group(1)
+apk = sys.argv[3] if len(sys.argv) > 3 else '2.0'
+build = {'gemelo': gem, 'firebase': fbv, 'apk': apk, 'apk_url': 'GemeloGestoria-v' + apk + '.apk'}
 # 1) Cargar configuración y adaptador antes que cualquier script de la página
 i = h.find('<script')
-h = h[:i] + '<script src="firebase-config.js"></script><script src="firebase-shim.js"></script>\n' + h[i:]
+h = h[:i] + '<script>window.GEMELO_BUILD=' + json.dumps(build) + ';</script><script src="firebase-config.js"></script><script src="firebase-shim.js"></script>\n' + h[i:]
+json.dump(build, open(os.path.join(out, 'version.json'), 'w'))
+print('Versiones:', build)
 # 2) Textos que hablan de Claude
 rep("No se ha podido abrir tu espacio privado en Claude (", "No se ha podido abrir la base de datos de Firebase (")
 rep("Los datos se guardan en el espacio privado de tu cuenta de Claude, dentro de esta página. Nadie más los ve, aunque compartas el enlace, y no se envían a ningún otro sitio.",
