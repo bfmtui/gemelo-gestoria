@@ -8,7 +8,7 @@
  */
 (function () {
   'use strict';
-  var EDICION = '1.3';
+  var EDICION = '1.4';
   var SDK = 'https://www.gstatic.com/firebasejs/10.14.1/';
   var TIENDA = 'tienda';
   var cfg = window.FIREBASE_CONFIG;
@@ -221,18 +221,7 @@
   setTimeout(comprobarVersion, 15000);
   setInterval(comprobarVersion, 5 * 60 * 1000);
   document.addEventListener('visibilitychange', function () { if (!document.hidden) comprobarVersion(); });
-  // Muestra la edición junto al número de versión del Gemelo
-  function marcarVersion() {
-    var v = document.getElementById('verBtn');
-    if (!v) return false;
-    if (!/Firebase/.test(v.textContent)) {
-      var apk = '';
-      try { if (window.GemeloAndroid) apk = ' · APK ' + window.GemeloAndroid.version(); } catch (e) {}
-      v.textContent = v.textContent + ' · Firebase ' + EDICION + apk;
-    }
-    return true;
-  }
-  var tries = 0, iv = setInterval(function () { if (marcarVersion() || ++tries > 40) clearInterval(iv); }, 250);
+  // La versión visible es la del propio Gemelo (solo texto). La de esta edición va en version.json y en el historial.
   window.claude = Object.freeze({
     use: function (name) {
       if (!cfg) return Promise.resolve(null);
