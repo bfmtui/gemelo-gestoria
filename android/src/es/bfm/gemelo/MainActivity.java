@@ -27,13 +27,14 @@ import java.io.OutputStream;
 
 public class MainActivity extends Activity {
 
-    static final String VERSION = "2.0";
+    static final String VERSION = "2.1";
     static final String APP_URL = "@@APP_URL@@";
     static final int VERDE = Color.rgb(31, 92, 74);
     static final int ELEGIR_ARCHIVO = 7;
 
     // Historial de cambios del APK: {versión, fecha, cambios}
     static final String[][] HISTORIAL = {
+        {"2.1", "02/12/2026", "Abre la app en su dominio propio, gemelo.kenoa.es. Sigue aceptando la dirección antigua de GitHub."},
         {"2.0", "01/12/2026", "Abre el Gemelo alojado en GitHub con los datos en Firebase, dentro de la propia app. Ya no necesita Chrome ni cuenta de Claude. Permite subir archivos y descargar copias."},
         {"1.1", "28/11/2026", "Compatible con Android 14, 15 y 16 (Xiaomi con HyperOS)."},
         {"1.0", "28/11/2026", "Primera versión: abría el Gemelo de Claude en una pestaña de Chrome."},
@@ -60,7 +61,8 @@ public class MainActivity extends Activity {
             @Override
             public boolean shouldOverrideUrlLoading(WebView v, String url) {
                 Uri u = Uri.parse(url);
-                if (u.getHost() != null && Uri.parse(APP_URL).getHost().equals(u.getHost())) return false;
+                String h = u.getHost();
+                if (h != null && (h.equals(Uri.parse(APP_URL).getHost()) || h.equals("bfmtui.github.io"))) return false;
                 try { startActivity(new Intent(Intent.ACTION_VIEW, u)); } catch (Exception e) { }
                 return true;
             }

@@ -8,7 +8,7 @@
  */
 (function () {
   'use strict';
-  var EDICION = '1.2';
+  var EDICION = '1.3';
   var SDK = 'https://www.gstatic.com/firebasejs/10.14.1/';
   var TIENDA = 'tienda';
   var cfg = window.FIREBASE_CONFIG;

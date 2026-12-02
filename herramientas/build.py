@@ -17,7 +17,7 @@ def rep(old, new, count=1):
 import json
 gem = re.search(r"\[\s*'(\d+\.\d+)'\s*,\s*'\d\d/\d\d/\d{4}'", h).group(1)
 fbv = re.search(r"var EDICION = '([\d.]+)'", open(os.path.join(here, 'firebase-shim.js'), encoding='utf-8').read()).group(1)
-apk = sys.argv[3] if len(sys.argv) > 3 else '2.0'
+apk = sys.argv[3] if len(sys.argv) > 3 else '2.1'
 build = {'gemelo': gem, 'firebase': fbv, 'apk': apk, 'apk_url': 'GemeloGestoria-v' + apk + '.apk'}
 # 1) Cargar configuración y adaptador antes que cualquier script de la página
 i = h.find('<script')
@@ -40,4 +40,5 @@ srcdir = os.path.dirname(os.path.abspath(src))
 for f in sorted(os.listdir(srcdir)):
     if f.endswith('.json') and f != 'apk-android.json':
         shutil.copy(os.path.join(srcdir, f), os.path.join(out, f))
+open(os.path.join(out, 'CNAME'), 'w').write('gemelo.kenoa.es\n')
 print('OK ->', out)

@@ -3,6 +3,12 @@
 La versión del Gemelo (2.19, 2.20…) es la de la propia aplicación y sigue su propio historial dentro de la app.
 Aquí se registra la versión de la **edición Firebase** (el adaptador, la web en GitHub y el APK).
 
+## Edición Firebase 1.3 · 02/12/2026
+- La web pasa a su dominio propio: https://gemelo.kenoa.es (archivo CNAME para GitHub Pages). La dirección antigua de GitHub redirige sola a la nueva.
+
+## APK Android 2.1 · 02/12/2026
+- Abre https://gemelo.kenoa.es y sigue aceptando la dirección antigua. Hace falta instalarlo en los móviles: el APK 2.0 abriría la web nueva en el navegador.
+
 ## Edición Firebase 1.2 · 01/12/2026
 - Un solo acceso: se entra con el correo y la contraseña de Firebase y el Gemelo ya no pide su usuario y contraseña. El usuario del Gemelo se reconoce por su correo.
 - «Cerrar sesión» del Gemelo cierra también la sesión de Firebase (se quita el botón flotante «Salir de Firebase»).
