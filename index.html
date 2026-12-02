@@ -126,8 +126,11 @@ body[data-rol=movil] #instBtn,body[data-rol=movil] #store,body[data-rol=movil] #
 body[data-rol=movil] header.top .wrap{padding-top:8px;padding-bottom:8px}body[data-rol=movil] header.top h1{font-size:17px;margin:0;line-height:1.2}body[data-rol=movil] header.top .hdr{gap:6px;align-items:center}body[data-rol=movil] header.top .hdr .mut{display:none}body[data-rol=movil] header.top .pill{min-height:26px!important;font-size:12px;padding:2px 9px}
 body[data-rol=movil] main .wrap{padding-top:6px}body[data-rol=movil] #v-movil-dia h2,body[data-rol=movil] #v-movil-hist h2{font-size:18px;margin:6px 0 0}body[data-rol=movil] #v-movil-dia>p,body[data-rol=movil] #v-movil-hist>p{font-size:13px;margin:0 0 6px}
 body[data-rol=movil] .mdBox{padding:8px 10px;gap:6px}body[data-rol=movil] .sdL input{font-size:16px;min-height:38px;padding:4px 8px}body[data-rol=movil] .sdX{min-height:36px;min-width:36px}body[data-rol=movil] .mdBox>button{min-height:36px;padding:4px}body[data-rol=movil] #tabs a{padding:6px 12px}body[data-rol=movil] main.band,body[data-rol=movil] main .wrap{padding-top:2px!important;margin-top:0!important}body[data-rol=movil] section{margin-top:0!important;padding-top:0!important}body[data-rol=movil] [data-cruce] table{font-size:12px}body[data-rol=movil] [data-cruce] td{padding:3px 4px}body[data-rol=movil] #mdF.col,body[data-rol=movil] #mhF.col{padding:8px;gap:8px}
+#instBtn,#sesBtn{display:none!important}#store:not(.bad){display:none!important}
+.heroD{margin-top:14px}.heroD>summary{cursor:pointer;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:99px;background:rgba(255,255,255,.1);font-weight:600;font-size:15px;list-style:none}.heroD>summary::-webkit-details-marker{display:none}.heroD>summary::before{content:'▸'}.heroD[open]>summary::before{content:'▾'}.heroD .hero{margin-top:12px}body[data-rol=movil] .heroD{display:none!important}
 .cModoE{outline:2px solid var(--bad);outline-offset:4px;border-radius:8px}
 .mdBox{border:1px solid var(--line,#ccc);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:8px}.sdH{display:flex;justify-content:space-between;gap:8px}
+.sdNv{display:flex;align-items:center;gap:8px;font-size:14px;margin:0}.sdNv input{max-width:150px;font-size:17px}
 .sdL{display:grid;grid-template-columns:1fr 1fr auto;gap:6px;align-items:center}.sdL[data-t=c]{grid-template-columns:1.3fr 1fr auto auto}.sdL[data-t=g]{grid-template-columns:1.4fr 1fr auto}.sdL input{min-width:0;font-size:17px}.sdL .chk{margin:0;white-space:nowrap;font-size:14px}.sdX{min-height:40px;min-width:40px;padding:0;font-size:20px;line-height:1}
 @media (max-width:480px){.sdL[data-t=c]{grid-template-columns:1fr 1fr auto}.sdL[data-t=c] [data-k=p]{grid-column:1/-1}.sdL[data-t=c]+.sdL[data-t=c]{border-top:1px dashed var(--line);padding-top:8px}}
 .thsort{background:none;border:0;padding:0;min-height:0;font:inherit;font-weight:700;color:inherit;cursor:pointer;text-align:left}.gfmv{min-height:36px;padding:0 12px}
@@ -141,7 +144,7 @@ nav.tabs .grupos{border-bottom:1px solid var(--line)}nav.tabs .grupos a{font-siz
 @media(max-width:1100px){.smCols3{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.smCols3>.smR{grid-column:1/-1}}@media(max-width:820px){.smCols3{grid-template-columns:minmax(0,1fr)}}
 .smRef{margin-top:6px;padding-top:6px;border-top:1px dashed var(--line);display:grid;gap:2px}
 </style>
-<script>window.GEMELO_BUILD={"gemelo": "2.27", "firebase": "1.3", "apk": "2.1", "apk_url": "GemeloGestoria-v2.1.apk"};</script><script src="firebase-config.js"></script><script src="firebase-shim.js"></script>
+<script>window.GEMELO_BUILD={"gemelo": "2.30", "firebase": "1.3", "apk": "2.1", "apk_url": "GemeloGestoria-v2.1.apk"};</script><script src="firebase-config.js"></script><script src="firebase-shim.js"></script>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
@@ -151,10 +154,11 @@ nav.tabs .grupos{border-bottom:1px solid var(--line)}nav.tabs .grupos a{font-siz
   <div class="hdr">
    <div>
     <h1>Gemelo de la gestoría</h1>
-    <div class="mut">Floristería de Tui · 2027 con <span id="gname">gestoría</span> supervisada · desde <span id="gfin">2028</span> por vuestra cuenta</div>
+    <div class="mut">Floristería de Tui<span hidden> · 2027 con <span id="gname">gestoría</span> supervisada · desde <span id="gfin">2028</span> por vuestra cuenta</span></div>
    </div>
    <div style="display:flex;flex-wrap:wrap;gap:8px"><button type="button" class="pill" id="instBtn" style="min-height:32px;border:0;color:inherit;cursor:pointer;font-weight:600;background:#c2185b">Instalar en el teléfono</button><button type="button" class="pill" id="sesBtn" hidden style="min-height:32px;border:0;color:inherit;cursor:pointer;font-weight:600;background:#37474f"></button><button type="button" class="pill" id="syncBtn" style="min-height:32px;border:0;color:inherit;cursor:pointer;font-weight:600;background:#2e7d32">Exportar / Importar</button><button type="button" class="pill" id="verBtn" style="min-height:32px;border:0;color:inherit;cursor:pointer;font-weight:600">Versión <span id="verNum"></span></button><span class="pill" id="store"><i></i><span>Conectando con tu espacio privado…</span></span></div>
   </div>
+  <details class="heroD" id="heroD"><summary id="heroS">Avisos</summary>
   <div class="hero">
    <div class="next">
     <div class="mut small" id="nextLbl">Próximo vencimiento</div>
@@ -166,7 +170,7 @@ nav.tabs .grupos{border-bottom:1px solid var(--line)}nav.tabs .grupos a{font-siz
     <div class="ribbon" id="ribbon" aria-label="Trámites por mes"></div>
     <div class="legend"><span><i class="dot d-ok"></i>Con justificante</span><span><i class="dot d-dice"></i>La gestoría dice hecho</span><span><i class="dot d-bad"></i>Vencido sin justificante</span><span><i class="dot d-pen"></i>Pendiente</span></div>
    </div>
-  </div>
+  </div></details>
  </div>
 </header>
 <nav class="tabs"><div class="wrap grupos" id="grupos"></div><div class="wrap" id="tabs"></div></nav>
@@ -186,14 +190,16 @@ nav.tabs .grupos{border-bottom:1px solid var(--line)}nav.tabs .grupos a{font-siz
   </form>
  </section>
  <section id="v-movil-hist" hidden>
-  <h2>Historial</h2><p class="mut" style="margin-top:0">Pulsa un día para verlo o corregirlo, o elige otra fecha para añadirla.</p>
-  <form id="mhF" class="col" style="max-width:560px" autocomplete="off">
+  <h2>Historial</h2>
+  <div id="mhTabla"><p class="mut" style="margin-top:0">Lo apuntado, día a día. Pulsa un día para abrirlo y corregirlo.</p>
+   <div class="bar" style="align-items:end"><label>Mes<input type="month" id="mhM"></label><button type="button" class="pri" id="mhNew">+ Añadir otro día</button></div>
+   <div id="mhList" class="scroll"></div></div>
+  <form id="mhF" class="col" style="max-width:560px" autocomplete="off" hidden>
+   <div class="bar" style="margin:0"><button type="button" id="mhBack">← Volver a la tabla</button></div>
    <label><b>Día</b><input type="date" id="mhD"></label>
    <div id="mhE" class="sdEd"></div>
    <div class="bar"><button class="pri">Guardar este día</button><button type="button" id="mhDel" class="danger" hidden>Borrar este día</button></div>
   </form>
-  <div class="bar"><label>Mes<input type="month" id="mhM"></label></div>
-  <div id="mhList"></div>
  </section>
  <section id="v-ejemplos" hidden>
   <h2>Ejemplos desde fotos</h2>
@@ -422,7 +428,7 @@ const MESL=['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','S
 const pad=n=>String(n).padStart(2,'0');
 const iso=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
 const pd=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)};
-const TODAY=iso(new Date());
+let TODAY=iso(new Date());
 const days=s=>Math.round((pd(s)-pd(TODAY))/864e5);
 const fmt=s=>{if(!s)return'—';const d=pd(s);return pad(d.getDate())+'/'+pad(d.getMonth()+1)+'/'+d.getFullYear()};
 const eur=n=>(n==null||n==='')?'—':Number(n).toLocaleString('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2})+' €';
@@ -560,7 +566,7 @@ $('#toastU').onclick=()=>{if(undoFn)undoFn();$('#toast').style.display='none'};
 
 // ---------- vistas ----------
 let verTodo=false;try{verTodo=localStorage.getItem('gemeloVerTodo')==='1'}catch(e){}
-const GRUPOS=[['semanal','GESTIONES SEMANALES',['semana','hoy','agenda','calendario','papeles']],['legis','LEGISLACIÓN',['normativa','obligaciones','ayudas']],['activa','GESTIÓN ACTIVA',['gestion-real','gastos-fijos','cotejo','documentos','incidencias','relevo']],['simulada','GESTIÓN SIMULADA',['gestion-simulada','movil-dia','movil-hist','ejemplos']],['ajustes','AJUSTES',['ajustes']]];
+const GRUPOS=[['simulada','GESTIÓN SIMULADA',['gestion-simulada','movil-dia','movil-hist','ejemplos']],['semanal','GESTIONES SEMANALES',['semana','hoy','agenda','calendario','papeles']],['legis','LEGISLACIÓN',['normativa','obligaciones','ayudas']],['activa','GESTIÓN ACTIVA',['gestion-real','gastos-fijos','cotejo','documentos','incidencias','relevo']],['ajustes','AJUSTES',['ajustes']]];
 const grupoDe=v=>(GRUPOS.find(g=>g[2].includes(v))||GRUPOS[0]);
 const VIEWS=[['movil-dia','Día anterior'],['movil-hist','Historial'],['semana','Semana'],['ejemplos','Ejemplos'],['hoy','Hoy'],['calendario','Calendario'],['agenda','Agenda'],['gestion-real','GESTIÓN REAL'],['gestion-simulada','GESTIÓN SIMULADA'],['gastos-fijos','GASTOS FIJOS'],['cotejo','Cotejo'],['documentos','Documentos'],['papeles','Papeles'],['ayudas','Ayudas'],['normativa','Normativa'],['obligaciones','Obligaciones'],['relevo','Relevo'],['incidencias','Incidencias'],['ajustes','Ajustes']];
 // ---------- aparatos, usuarios y roles ----------
@@ -695,7 +701,7 @@ function renderUsuarios(){
 $('#sesBtn').onclick=menuSes;
 let view='calendario',mes='';
 const secOf=v=>v.startsWith('gestion')?'salud':v;
-function route(){let h=location.hash.slice(1);if(h==='salud')h='gestion-real';const pv=vistasPermitidas();view=VIEWS.some(v=>v[0]===h)?h:(innerWidth<700?'hoy':'calendario');if(pv.length&&!pv.includes(view))view=pv.includes('hoy')?'hoy':pv[0];if(view.startsWith('gestion'))salMode=view==='gestion-real'?'real':'plan';document.body.dataset.view=view;for(const[v]of VIEWS)if(v!=='gestion-simulada')$('#v-'+secOf(v)).hidden=secOf(v)!==secOf(view);render()}
+function route(){let h=location.hash.slice(1);if(h==='salud')h='gestion-real';const pv=vistasPermitidas();view=VIEWS.some(v=>v[0]===h)?h:'gestion-simulada';if(pv.length&&!pv.includes(view))view=pv.includes('gestion-simulada')?'gestion-simulada':pv.includes('hoy')?'hoy':pv[0];if(view.startsWith('gestion'))salMode=view==='gestion-real'?'real':'plan';document.body.dataset.view=view;for(const[v]of VIEWS)if(v!=='gestion-simulada')$('#v-'+secOf(v)).hidden=secOf(v)!==secOf(view);render()}
 addEventListener('hashchange',route);
 
 function render(){
@@ -724,6 +730,7 @@ function render(){
  if(openInc)al.unshift({t:'bad',m:openInc+(openInc>1?' incidencias abiertas':' incidencia abierta')+' con la gestoría',go:'incidencias'});
  $('#alerts').innerHTML=al.length?al.slice(0,40).map((a,i)=>'<li tabindex="0" data-i="'+i+'"><i class="dot '+(a.t==='bad'?'d-bad':'d-dice')+'"></i><span>'+esc(a.m)+'</span></li>').join(''):'<li><i class="dot d-ok"></i><span>Sin avisos. Todo lo vencido tiene justificante.</span></li>';
  $('#alerts').onclick=e=>{const li=e.target.closest('li[data-i]');if(!li)return;const a=al[li.dataset.i];if(a.go)location.hash=a.go;else openOb(a.id)};
+ {const dd=nx?days(nx.plazo):null;$('#heroS').textContent=(al.length?al.length+(al.length>1?' avisos':' aviso'):'Sin avisos')+(nx?' · próximo vencimiento '+(dd===0?'hoy':dd===1?'mañana':'en '+dd+' días'):'')}
  $('#nextLbl').textContent=al.length?al.length+(al.length>1?' avisos':' aviso')+' · próximo vencimiento':'Próximo vencimiento';
  // cinta
  const months=[];for(let i=0;i<14;i++){const d=new Date(2026,11+i,1);months.push(d.getFullYear()+'-'+pad(d.getMonth()+1))}
@@ -1054,7 +1061,7 @@ function simCalc(k,i,p,pc){
  const r=S.sim[k]||{},iv=pc.iv,md=sdMes(k),vI=num(r.ventas)??(md.n?md.v:pc.mes(i)),prop=num(r.ventas)==null&&!md.n,comp=num(r.compras)??(md.n?md.c:vI/iv*(1-pc.m)),ov=num(r.otrosVar)||0,base=vI/iv;
  return{vI,comp,ov,base,F:pc.Fm(i),ben:base-comp-ov-pc.Fm(i),mg:base?(base-comp-ov)/base*100:null,prop:prop&&num(r.compras)==null,md,r};
 }
-function sdResumen(y){const M=MES.map((_,i)=>[i,sdMes(y+'-'+pad(i+1))]).filter(([,m])=>m.n);return '<h3>Datos diarios del móvil de '+y+'</h3><p class="mut small">Lo que se apunta en «Día anterior» e «Historial». Si un mes tiene datos del móvil y no has escrito cifras a mano, la simulación usa la suma de esos días (marcado «móvil»). Lo que escribas a mano en un mes manda sobre esto.</p>'+(M.length?'<table class="stack"><thead><tr><th>Mes</th><th>Días</th><th>Ventas</th><th>Compras</th><th>Sin pagar</th><th>Gastos fijos pagados</th></tr></thead><tbody>'+M.map(([i,m])=>'<tr><td>'+MESL[i]+'</td><td class="n">'+m.n+'</td><td class="n">'+eur(m.v)+'</td><td class="n">'+eur(m.c)+'</td><td class="n">'+(m.pend?'<span class="c-bad">'+eur(m.pend)+'</span>':'—')+'</td><td class="n">'+(m.g?eur(m.g):'—')+'</td></tr>').join('')+'</tbody></table>':'<p class="small mut">Todavía no hay datos del móvil en '+y+'.</p>')+'<div class="bar"><a href="#movil-hist">Ver el historial día a día</a></div>'}
+function sdResumen(y){const M=MES.map((_,i)=>[i,sdMes(y+'-'+pad(i+1))]).filter(([,m])=>m.n);return '<h3>Datos diarios del móvil de '+y+'</h3><p class="mut small">Lo que se apunta en «Día anterior» e «Historial». Si un mes tiene datos del móvil y no has escrito cifras a mano, la simulación usa la suma de esos días (marcado «móvil»). Lo que escribas a mano en un mes manda sobre esto.</p>'+(M.length?'<table class="stack"><thead><tr><th>Mes</th><th>Días</th><th>Ventas</th><th>Nº de ventas</th><th>Venta media</th><th>Compras</th><th>Sin pagar</th><th>Gastos fijos pagados</th></tr></thead><tbody>'+M.map(([i,m])=>'<tr><td>'+MESL[i]+'</td><td class="n">'+m.n+'</td><td class="n">'+eur(m.v)+'</td><td class="n">'+(m.nv?m.nv+(m.dNv<m.n?' <span class="mut small">('+m.dNv+' de '+m.n+' días)</span>':''):'—')+'</td><td class="n">'+(m.media!=null?eur(m.media):'—')+'</td><td class="n">'+eur(m.c)+'</td><td class="n">'+(m.pend?'<span class="c-bad">'+eur(m.pend)+'</span>':'—')+'</td><td class="n">'+(m.g?eur(m.g):'—')+'</td></tr>').join('')+'</tbody>'+(()=>{const T=M.reduce((a,[,m])=>({v:a.v+m.v,nv:a.nv+m.nv,vN:a.vN+(m.media!=null?m.media*m.nv:0),c:a.c+m.c,p:a.p+m.pend,g:a.g+m.g,n:a.n+m.n}),{v:0,nv:0,vN:0,c:0,p:0,g:0,n:0});return '<tfoot><tr><th>Total '+y+'</th><th class="n">'+T.n+'</th><th class="n">'+eur(T.v)+'</th><th class="n">'+(T.nv||'—')+'</th><th class="n">'+(T.nv?eur(T.vN/T.nv):'—')+'</th><th class="n">'+eur(T.c)+'</th><th class="n">'+(T.p?eur(T.p):'—')+'</th><th class="n">'+(T.g?eur(T.g):'—')+'</th></tr></tfoot>'})()+'</table><p class="small mut">Venta media = ventas de los días con número de ventas apuntado ÷ número de ventas.</p>':'<p class="small mut">Todavía no hay datos del móvil en '+y+'.</p>')+'<div class="bar"><a href="#movil-hist">Ver el historial día a día</a></div>'}
 function renderSim(y,p,pc){
  $('#salSim').innerHTML='<h3 style="margin-top:0">Ventas y compras simuladas de '+y+'</h3><p class="mut small">Pulsa un mes para escribir tus cifras. Los meses que no toques llevan el mínimo para ganar '+e0(pc.B)+' de beneficio ese mes (ventas y compras según el margen) y salen más claros en el gráfico.</p><div class="bar"><button type="button" id="simReset">Borrar las cifras simuladas de '+y+'</button></div><table class="stack"><thead><tr><th>Mes</th><th>Ventas simuladas</th><th>Compras simuladas</th><th>Gastos fijos</th><th>Beneficio</th><th>Margen</th><th>Ventas reales</th></tr></thead><tbody>'+
  salData.map((x,i)=>'<tr data-s="'+y+'-'+pad(i+1)+'" style="cursor:pointer"><td>'+MESL[i]+(x.prop?' <span class="mut small">mínimo</span>':'')+(x.sc.md.n&&!(num(x.sc.r.ventas)!=null&&num(x.sc.r.compras)!=null)?' <span class="chip c-dice" style="font-size:11px;padding:1px 7px">móvil · '+x.sc.md.n+(x.sc.md.n===1?' día':' días')+'</span>':'')+'</td><td class="n">'+eur(x.v)+'</td><td class="n">'+eur(x.sc.comp+x.sc.ov)+'</td><td class="n">'+eur(x.sc.F)+'</td><td class="n '+(x.ben>=0?'pos':'neg')+'">'+eur(x.ben)+'</td><td class="n">'+(x.sc.mg==null?'—':Math.round(x.sc.mg)+' %')+'</td><td class="n">'+(x.real!=null?eur(x.real):'<span class="mut">—</span>')+'</td></tr>').join('')+'</tbody></table>'+sdResumen(y);
@@ -1391,7 +1398,7 @@ const sdLV=(l={})=>'<div class="sdL" data-t="v"><input data-k="i" inputmode="dec
 const sdLG=(l={})=>'<div class="sdL" data-t="g"><input data-k="k" list="sdGL" placeholder="Concepto (luz, alquiler…)" value="'+esc(l.k||'')+'" aria-label="Concepto del gasto fijo"><input data-k="i" inputmode="decimal" placeholder="Importe €" value="'+esc(sdTxt(l.i))+'" aria-label="Importe del pago"><button type="button" class="sdX" aria-label="Quitar línea">×</button></div>';
 const sdLC=(l={})=>'<div class="sdL" data-t="c"><input data-k="p" list="sdPL" placeholder="Proveedor" value="'+esc(l.p||'')+'" aria-label="Proveedor"><input data-k="i" inputmode="decimal" placeholder="Importe €" value="'+esc(sdTxt(l.i))+'" aria-label="Importe de la compra"><label class="chk"><input type="checkbox" data-k="pag"'+(l.pag?' checked':'')+'>Pagado</label><button type="button" class="sdX" aria-label="Quitar línea">×</button></div>';
 function sdEdPinta(box,x,lbl){const vl=sdVL(x),cl=sdCL(x),gl=sdGL(x),f=box.id==='mdE'?ayer():$('#mhD').value;box.dataset.f=f||'';
- box.innerHTML='<div class="mdBox"><div class="sdH"><b>Total ventas '+lbl+'</b><b data-sum="v"></b></div><div data-ls="v">'+(vl.length?vl:[{}]).map(sdLV).join('')+'</div><button type="button" data-add="v">+ Añadir venta</button></div>'
+ box.innerHTML='<div class="mdBox"><div class="sdH"><b>Total ventas '+lbl+'</b><b data-sum="v"></b></div><label class="sdNv">Número de ventas<input data-nv inputmode="numeric" placeholder="Cuántos tickets o ventas" value="'+esc(x&&x.nv!=null?String(x.nv):'')+'"></label><div data-ls="v">'+(vl.length?vl:[{}]).map(sdLV).join('')+'</div><button type="button" data-add="v">+ Añadir venta</button></div>'
   +'<div class="mdBox"><div class="sdH"><b>Compras '+lbl+'</b><b data-sum="c"></b></div><div data-ls="c">'+(cl.length?cl:[{}]).map(sdLC).join('')+'</div><button type="button" data-add="c">+ Añadir compra</button></div>'
   +'<div class="mdBox"><div class="sdH"><b>Pagos de gastos fijos</b><b data-sum="g"></b></div><div data-ls="g">'+(gl.length?gl:[{}]).map(sdLG).join('')+'</div><button type="button" data-add="g">+ Añadir pago</button><div data-cruce class="small"></div></div>'
   +'<datalist id="sdPL">'+sdProvs().map(p=>'<option value="'+esc(p)+'">').join('')+'</datalist><datalist id="sdGL">'+sdConceptos(f).map(p=>'<option value="'+esc(p)+'">').join('')+'</datalist>';
@@ -1400,7 +1407,8 @@ function sdEdLee(box){const vl=[],cl=[];
  box.querySelectorAll('.sdL[data-t=v]').forEach(r=>{const i=sdNum(r.querySelector('[data-k=i]').value),n=r.querySelector('[data-k=n]').value.trim();if(i!=null){const o={i};if(n)o.n=n.slice(0,60);vl.push(o)}});
  box.querySelectorAll('.sdL[data-t=c]').forEach(r=>{const i=sdNum(r.querySelector('[data-k=i]').value),p=r.querySelector('[data-k=p]').value.trim().slice(0,60),pg=r.querySelector('[data-k=pag]').checked;if(i!=null){const o={p,i};if(pg)o.pag=true;cl.push(o)}});
  const gl=[];box.querySelectorAll('.sdL[data-t=g]').forEach(r=>{const i=sdNum(r.querySelector('[data-k=i]').value),k=r.querySelector('[data-k=k]').value.trim().slice(0,60);if(i!=null)gl.push({k,i})});
- return{vl,cl,gl}}
+ const nt=(box.querySelector('[data-nv]')||{}).value,nv=nt&&/^\s*\d+\s*$/.test(nt)?+nt:null;
+ return{vl,cl,gl,nv}}
 function sdEdSuma(box){const{vl,cl,gl}=sdEdLee(box);const sv=vl.reduce((a,l)=>a+l.i,0),sc=cl.reduce((a,l)=>a+l.i,0),sg=gl.reduce((a,l)=>a+l.i,0);box.querySelector('[data-sum=v]').textContent=eur(r2(sv));box.querySelector('[data-sum=c]').textContent=eur(r2(sc));box.querySelector('[data-sum=g]').textContent=eur(r2(sg));
  const f=box.dataset.f,cz=box.querySelector('[data-cruce]');if(!f||!cz)return;const ym=f.slice(0,7),guard=S.sd[f]?sdGL(S.sd[f]):[];
  const C=gfCruce(ym).map(c=>{const k=gfNorm(c.k),ya=guard.filter(l=>gfNorm(l.k)===k).reduce((a,l)=>a+(num(l.i)||0),0),ahora=gl.filter(l=>gfNorm(l.k)===k).reduce((a,l)=>a+l.i,0);return{...c,pg:r2(c.pg-ya+ahora)}});
@@ -1416,24 +1424,29 @@ function sdGuardar(f,box){
  if(!vl.length&&!cl.length&&!gl.length){if(S.sd[f]){const prev=S.sd[f];put('sd:'+f,null);toast('Día borrado',()=>put('sd:'+f,prev))}else toast('Escribe al menos un importe');return false}
  if(cl.some(l=>!l.p)){toast('Pon el proveedor en cada compra');const r=[...box.querySelectorAll('.sdL[data-t=c]')].find(r=>sdNum(r.querySelector('[data-k=i]').value)!=null&&!r.querySelector('[data-k=p]').value.trim());r&&r.querySelector('[data-k=p]').focus();return false}
  if(gl.some(l=>!l.k)){toast('Pon el concepto en cada pago de gasto fijo');const r=[...box.querySelectorAll('.sdL[data-t=g]')].find(r=>sdNum(r.querySelector('[data-k=i]').value)!=null&&!r.querySelector('[data-k=k]').value.trim());r&&r.querySelector('[data-k=k]').focus();return false}
- const c=r2(cl.reduce((a,l)=>a+l.i,0)),o={v:r2(vl.reduce((a,l)=>a+l.i,0)),c,vl,cl};if(gl.length){o.gl=gl;o.g=r2(gl.reduce((a,l)=>a+l.i,0))}if(c&&cl.every(l=>l.pag))o.pag=true;put('sd:'+f,o);toast('Guardado: '+diaL(f));return true}
-function sdMes(k){let v=0,c=0,g=0,n=0,pend=0;for(const[f,x]of Object.entries(S.sd))if(f.startsWith(k)&&x){v+=num(x.v)||0;c+=num(x.c)||0;g+=num(x.g)||0;n++;pend+=sdPend(x)}return{v:r2(v),c:r2(c),g:r2(g),n,pend:r2(pend)}}
+ const c=r2(cl.reduce((a,l)=>a+l.i,0)),o={v:r2(vl.reduce((a,l)=>a+l.i,0)),c,vl,cl};if(gl.length){o.gl=gl;o.g=r2(gl.reduce((a,l)=>a+l.i,0))}const nv=sdEdLee(box).nv;if(nv!=null)o.nv=nv;if(c&&cl.every(l=>l.pag))o.pag=true;put('sd:'+f,o);toast('Guardado: '+diaL(f));return true}
+function sdMes(k){let v=0,c=0,g=0,n=0,pend=0,nv=0,vNv=0,dNv=0;for(const[f,x]of Object.entries(S.sd))if(f.startsWith(k)&&x){v+=num(x.v)||0;c+=num(x.c)||0;g+=num(x.g)||0;n++;pend+=sdPend(x);if(num(x.nv)){nv+=num(x.nv);vNv+=num(x.v)||0;dNv++}}return{v:r2(v),c:r2(c),g:r2(g),n,pend:r2(pend),nv,dNv,media:nv?r2(vNv/nv):null}}
 let mdCargado='',mhCargado='';
 function renderMovDia(){const f=ayer();$('#mdFecha').textContent=diaL(f).replace(/^./,m=>m.toUpperCase())+(S.sd[f]?' · ya apuntado':'');
  const sig=f+JSON.stringify(S.sd[f]||null);if(!$('#v-movil-dia').contains(document.activeElement)&&sig!==mdCargado){mdCargado=sig;sdEdPinta($('#mdE'),S.sd[f],'día anterior')}}
 $('#mdF').onsubmit=e=>{e.preventDefault();document.activeElement.blur&&document.activeElement.blur();mdCargado='';sdGuardar(ayer(),$('#mdE'))};
 function mhCarga(f){$('#mhD').value=f;mhCargado=f+JSON.stringify(S.sd[f]||null);sdEdPinta($('#mhE'),S.sd[f],'del día');$('#mhDel').hidden=!S.sd[f]}
 function renderMovHist(){
- if(!$('#mhD').value)mhCarga(ayer());if(!$('#mhM').value)$('#mhM').value=TODAY.slice(0,7);
- const f=$('#mhD').value;if(!$('#v-movil-hist').contains(document.activeElement)&&f+JSON.stringify(S.sd[f]||null)!==mhCargado)mhCarga(f);
+ if(!$('#mhM').value)$('#mhM').value=TODAY.slice(0,7);
+ const f=$('#mhD').value;if(!$('#mhF').hidden&&f&&!$('#mhF').contains(document.activeElement)&&f+JSON.stringify(S.sd[f]||null)!==mhCargado)mhCarga(f);
  const k=$('#mhM').value,L=Object.entries(S.sd).filter(([f,x])=>x&&f.startsWith(k)).sort((a,b)=>b[0].localeCompare(a[0])),t=sdMes(k);
- $('#mhList').innerHTML=L.length?'<table class="small"><thead><tr><th>Día</th><th class="n">Ventas</th><th class="n">Compras</th><th>Pagado</th><th class="n">Fijos</th></tr></thead><tbody>'+L.map(([f,x])=>{const cl=sdCL(x),pe=sdPend(x),pv=[...new Set(cl.map(l=>l.p).filter(Boolean))];return '<tr data-sdf="'+f+'" style="cursor:pointer"><td>'+DOWL[pd(f).getDay()].slice(0,3)+' '+fmt(f)+'<br><span class="mut">'+sdVL(x).length+(sdVL(x).length===1?' venta':' ventas')+'</span></td><td class="n">'+eur(num(x.v)||0)+'</td><td class="n">'+eur(num(x.c)||0)+(pv.length?'<br><span class="mut">'+esc(pv.join(', '))+'</span>':'')+'</td><td>'+(cl.length?(pe?'<span class="c-bad">Falta '+eur(r2(pe))+'</span>':'<span class="c-ok">Sí</span>'):'—')+'</td><td class="n">'+(num(x.g)?eur(num(x.g))+'<br><span class="mut">'+esc(sdGL(x).map(l=>l.k).join(', '))+'</span>':'—')+'</td></tr>'}).join('')+'</tbody><tfoot><tr><th>'+t.n+(t.n===1?' día':' días')+'</th><th class="n">'+eur(t.v)+'</th><th class="n">'+eur(t.c)+'</th><th>'+(t.pend?'<span class="c-bad">'+eur(t.pend)+' sin pagar</span>':'')+'</th><th class="n">'+eur(t.g)+'</th></tr></tfoot></table>':'<p class="small mut">No hay días apuntados en este mes.</p>';
+ $('#mhList').innerHTML=L.length?'<table class="small"><thead><tr><th>Día</th><th class="n">Ventas</th><th class="n">Compras</th><th>Pagado</th><th class="n">Fijos</th></tr></thead><tbody>'+L.map(([f,x])=>{const cl=sdCL(x),pe=sdPend(x),pv=[...new Set(cl.map(l=>l.p).filter(Boolean))];return '<tr data-sdf="'+f+'" tabindex="0" style="cursor:pointer" title="Abrir para editar"><td><b>'+DOWL[pd(f).getDay()].slice(0,3)+' '+fmt(f)+'</b> <span class="c-ok small">editar ›</span>'+'<br><span class="mut">'+(num(x.nv)?x.nv+(num(x.nv)===1?' venta':' ventas')+' · media '+eur((num(x.v)||0)/num(x.nv)):sdVL(x).length+(sdVL(x).length===1?' línea':' líneas'))+'</span></td><td class="n">'+eur(num(x.v)||0)+'</td><td class="n">'+eur(num(x.c)||0)+(pv.length?'<br><span class="mut">'+esc(pv.join(', '))+'</span>':'')+'</td><td>'+(cl.length?(pe?'<span class="c-bad">Falta '+eur(r2(pe))+'</span>':'<span class="c-ok">Sí</span>'):'—')+'</td><td class="n">'+(num(x.g)?eur(num(x.g))+'<br><span class="mut">'+esc(sdGL(x).map(l=>l.k).join(', '))+'</span>':'—')+'</td></tr>'}).join('')+'</tbody><tfoot><tr><th>'+t.n+(t.n===1?' día':' días')+'</th><th class="n">'+eur(t.v)+'</th><th class="n">'+eur(t.c)+'</th><th>'+(t.pend?'<span class="c-bad">'+eur(t.pend)+' sin pagar</span>':'')+'</th><th class="n">'+eur(t.g)+'</th></tr></tfoot></table>':'<p class="small mut">No hay días apuntados en este mes.</p>';
 }
 $('#mhD').addEventListener('change',()=>mhCarga($('#mhD').value));
 $('#mhM').addEventListener('change',()=>render());
-$('#mhList').addEventListener('click',e=>{const tr=e.target.closest('[data-sdf]');if(!tr)return;mhCarga(tr.dataset.sdf);$('#mhF').scrollIntoView({block:'start'})});
-$('#mhF').onsubmit=e=>{e.preventDefault();document.activeElement.blur&&document.activeElement.blur();mhCargado='';sdGuardar($('#mhD').value,$('#mhE'))};
-$('#mhDel').onclick=()=>{const f=$('#mhD').value,prev=S.sd[f];if(!prev)return;put('sd:'+f,null);mhCarga(f);toast('Día borrado',()=>put('sd:'+f,prev))};
+function mhModo(ed){$('#mhF').hidden=!ed;$('#mhTabla').hidden=ed;scrollTo(0,0)}
+function mhAbrir(f){mhCarga(f);mhModo(true)}
+$('#mhList').addEventListener('click',e=>{const tr=e.target.closest('[data-sdf]');if(!tr)return;mhAbrir(tr.dataset.sdf)});
+$('#mhList').addEventListener('keydown',e=>{const tr=e.target.closest('[data-sdf]');if(tr&&(e.key==='Enter'||e.key===' ')){e.preventDefault();mhAbrir(tr.dataset.sdf)}});
+$('#mhNew').onclick=()=>{const f=S.sd[ayer()]?TODAY:ayer();mhAbrir(f);setTimeout(()=>$('#mhD').focus(),50)};
+$('#mhBack').onclick=()=>{mhModo(false);render()};
+$('#mhF').onsubmit=e=>{e.preventDefault();document.activeElement.blur&&document.activeElement.blur();mhCargado='';const f=$('#mhD').value;if(sdGuardar(f,$('#mhE'))!==false){$('#mhM').value=f.slice(0,7);mhModo(false);render()}};
+$('#mhDel').onclick=()=>{const f=$('#mhD').value,prev=S.sd[f];if(!prev)return;put('sd:'+f,null);mhModo(false);toast('Día borrado',()=>put('sd:'+f,prev))};
 
 // ---------- ejemplos de ventas y compras desde fotos ----------
 const DOWN=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
@@ -1711,6 +1724,9 @@ if(standalone())$('#instBtn').hidden=true;
 
 // ---------- versiones ----------
 const VERSIONES=[
+ ['2.30','02/12/2026','Historial (usuario Solo insertar datos): ahora se abre como una tabla con todo lo apuntado en el mes; al pulsar un día se abre su edición, y al guardar o con «Volver a la tabla» se vuelve a la tabla. Botón «+ Añadir otro día».'],
+ ['2.29','02/12/2026','«Día anterior» e «Historial»: nuevo campo «Número de ventas» junto al total de ventas. En GESTIÓN SIMULADA, la tabla de datos del móvil muestra por mes y en total el importe de ventas, el número de ventas y la venta media; el historial muestra la media de cada día.'],
+ ['2.28','02/12/2026','Reorganización: GESTIÓN SIMULADA es la primera pestaña y la que se abre al entrar. La cabecera queda solo con «Floristería de Tui», Exportar / Importar y la versión (fuera «Instalar en el teléfono», la píldora de sesión y el «Guardado en…», que solo sale si hay un problema al guardar). La sesión (cerrar sesión, contraseña, aparato) está ahora dentro del botón de la versión. Los avisos y el próximo vencimiento van en una lista desplegable cerrada. Arreglado: si la app se quedaba abierta de un día para otro, «Día anterior» proponía un día atrasado; ahora al cambiar el día guarda lo escrito y se recarga con la fecha nueva.'],
  ['2.27','01/12/2026','Usuario «Solo insertar datos»: arreglado que en la edición Firebase (entrada con correo) siguieran saliendo «Instalar en el teléfono», «Exportar / Importar», el estado de guardado y el bloque de avisos y vencimientos. Ahora solo ve su nombre, la versión y sus dos pantallas.'],
  ['2.26','01/12/2026','Edición Firebase, pantalla «Vincular tu correo»: deja claro que hay que poner el usuario y la contraseña antiguos del Gemelo (no el correo); si se escribe un correo, avisa, y explica siempre que quien no tenía usuario debe pedir al administrador que añada su correo en Ajustes → Usuarios.'],
  ['2.25','01/12/2026','Edición Firebase: si entras con un correo que aún no tiene usuario, puedes vincularlo una vez con tu usuario y contraseña antiguos del Gemelo («Vincular con mi usuario del Gemelo»); después se entra solo con el correo. En Claude todo sigue igual.'],
@@ -1752,7 +1768,7 @@ const VERSIONES=[
 $('#verNum').textContent=VERSIONES[0][0];
 const verHTML=()=>'<table class="stack"><thead><tr><th>Versión</th><th>Fecha</th><th>Qué cambió</th></tr></thead><tbody>'+VERSIONES.map(([v,d,t])=>'<tr><td><b>'+esc(v)+'</b></td><td class="n">'+esc(d)+'</td><td>'+esc(t)+'</td></tr>').join('')+'</tbody></table>';
 $('#verList').innerHTML=verHTML();
-$('#verBtn').onclick=()=>openDlg('Control de versiones','Versión '+VERSIONES[0][0],verHTML()+'<p class="mut small">Tus datos no cambian al actualizar la aplicación.</p>','');
+$('#verBtn').onclick=()=>{openDlg('Control de versiones','Versión '+VERSIONES[0][0],(SES?'<p class="small">Sesión: <b>'+esc(SES.u)+'</b> · '+esc(ROLN[(yo()||{}).rol]||'')+' · '+esc(DISP.nombre)+'</p>':'')+verHTML()+'<p class="mut small">Tus datos no cambian al actualizar la aplicación.</p>',(SES?'<button type="button" id="verSes">Mi sesión (cerrar sesión, contraseña, aparato)</button>':'')+'<button value="cancel">Cerrar</button>');if($('#verSes'))$('#verSes').onclick=()=>{dlg.close();menuSes()}};
 
 // ---------- borradores y aviso de actualización ----------
 // Lo que se está escribiendo se guarda en este aparato al momento y se recupera al volver a abrir (tras una actualización o un cierre).
@@ -1778,8 +1794,8 @@ function borrRecupera(){if(borrHecho||!yo())return;borrHecho=true;let o=null;try
  if(o.view&&vistasPermitidas().includes(o.view)&&o.view!==view)location.hash=o.view;
  for(const[id,v]of Object.entries(o.vals||{})){const el=document.getElementById(id);if(!el)continue;if(el.type==='checkbox'){if(el.checked!==v){el.checked=v;n++}}else if(el.value!==v&&v!==''){el.value=v;n++;if(['hE','hT','hZ','hC','h21'].includes(id))hoyHold=true}}
  if(o.cModo&&typeof cModo!=='undefined'){cModo=o.cModo;pintaModo()}
- const md=o.sd&&o.sd.md;if(md&&md.f===ayer()&&(md.vl.length||md.cl.length||(md.gl||[]).length)&&JSON.stringify({vl:md.vl,cl:md.cl,gl:md.gl||[]})!==JSON.stringify({vl:sdVL(S.sd[md.f]),cl:sdCL(S.sd[md.f]),gl:sdGL(S.sd[md.f])})){sdEdPinta($('#mdE'),md,'día anterior');mdCargado=md.f+JSON.stringify(S.sd[md.f]||null);n++}
- const mh=o.sd&&o.sd.mh;if(mh&&mh.f&&(mh.vl.length||mh.cl.length||(mh.gl||[]).length)&&JSON.stringify({vl:mh.vl,cl:mh.cl,gl:mh.gl||[]})!==JSON.stringify({vl:sdVL(S.sd[mh.f]),cl:sdCL(S.sd[mh.f]),gl:sdGL(S.sd[mh.f])})){$('#mhD').value=mh.f;sdEdPinta($('#mhE'),mh,'del día');mhCargado=mh.f+JSON.stringify(S.sd[mh.f]||null);$('#mhDel').hidden=!S.sd[mh.f];n++}
+ const md=o.sd&&o.sd.md;if(md&&md.f===ayer()&&(md.vl.length||md.cl.length||(md.gl||[]).length||md.nv!=null)&&JSON.stringify({vl:md.vl,cl:md.cl,gl:md.gl||[],nv:md.nv??null})!==JSON.stringify({vl:sdVL(S.sd[md.f]),cl:sdCL(S.sd[md.f]),gl:sdGL(S.sd[md.f]),nv:(S.sd[md.f]||{}).nv??null})){sdEdPinta($('#mdE'),md,'día anterior');mdCargado=md.f+JSON.stringify(S.sd[md.f]||null);n++}
+ const mh=o.sd&&o.sd.mh;if(mh&&mh.f&&(mh.vl.length||mh.cl.length||(mh.gl||[]).length||mh.nv!=null)&&JSON.stringify({vl:mh.vl,cl:mh.cl,gl:mh.gl||[],nv:mh.nv??null})!==JSON.stringify({vl:sdVL(S.sd[mh.f]),cl:sdCL(S.sd[mh.f]),gl:sdGL(S.sd[mh.f]),nv:(S.sd[mh.f]||{}).nv??null})){mhModo(true);$('#mhD').value=mh.f;sdEdPinta($('#mhE'),mh,'del día');mhCargado=mh.f+JSON.stringify(S.sd[mh.f]||null);$('#mhDel').hidden=!S.sd[mh.f];n++}
  try{hoyTot()}catch(e){}
  if(n)toast('He recuperado lo que estabas escribiendo'+(o.ver&&o.ver!==VERSIONES[0][0]?' antes de actualizar a la versión '+VERSIONES[0][0]:'')+'. Revísalo y pulsa Guardar.')}
 // Para la edición Firebase: su adaptador llama a esto antes de recargar.
@@ -1793,6 +1809,9 @@ function verCheck(){if(window.GEMELO_SIN_AVISO_PROPIO)return;fetch('index.html?t
 $('#updGo').onclick=()=>{borrGuarda();if(dlg.open)dlg.close();location.reload()};
 $('#updNo').onclick=()=>{verOculta=verNueva;$('#updBar').hidden=true};
 setTimeout(verCheck,8000);setInterval(verCheck,5*60*1000);
+// Cambio de día con la app abierta (el APK la deja abierta de un día para otro): guarda lo escrito y recarga con la fecha nueva.
+function diaCheck(){if(iso(new Date())!==TODAY){try{borrGuarda()}catch(e){}location.reload()}}
+setInterval(diaCheck,60*1000);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')diaCheck()});addEventListener('focus',diaCheck);
 
 // ---------- normativa ----------
 let NR=null,nrErr=false;
